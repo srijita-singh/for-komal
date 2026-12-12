@@ -1,0 +1,1915 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f9e5ef">
+  <meta name="robots" content="noindex">
+  <title>A little something for Komal</title>
+  <meta property="og:title" content="A little something for Komal">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="For you, from Sri. Open when you have a minute.">
+  <meta name="description" content="For you, from Sri. Open when you have a minute.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="A little something for Komal">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:,">
+  <script>
+    // Sri’s edit corner. This is a playful lock. View Source reveals the contents.
+    const CONFIG = {
+      birthday: new Date("2026-12-13T00:00:00+05:30"),
+      passwords: ["teddy", "encore", "sri"],
+      aliases: [["teddybear"], [], ["srijita", "suru"]],
+      showNextPasswordInPage: false,
+      whisperAfterTries: 4, // 0 turns off the whisper
+      testKey: "sri1312", // empty disables preview
+      features: {
+        aliases: true, sharePass: true, photos: true, photoTool: true, mic: true,
+        birthdayTune: true, wakeLock: true, vibrate: true, reply: true,
+        jar: true, vouchers: true, bearHug: true, bowSecret: true,
+        curtains: true, browserBack: true, linkPreview: true
+      },
+      // Use country code and digits only. Empty offers the share sheet or Copy.
+      replyPhone: "",
+      reactions: ["🥹", "💗", "😂", "🫂", "🎀"],
+      // Keep images local. Paste items like {src:"data:image/jpeg;base64,...", caption:"..."}
+      photos: [],
+      bowLine: "Psst, Komal… the bear asked for a second slice too. 🎀",
+      hugLine: "Ek tight hug from Sri. Hold on, I’m not done yet! 🧸",
+      jarNotes: [
+        "May the next song you hear be exactly the one you needed.",
+        "You can tell me the long version. I like the details.",
+        "I hope you get a whole afternoon with nothing to rush for.",
+        "Aaj thoda sa time apne liye bhi, okay?",
+        "The last bite of cake is yours. I’ve decided.",
+        "I hope somebody makes you laugh until you forget what you were saying.",
+        "You’re allowed to be proud of the small wins too.",
+        "You don’t have to be cheerful to be good company.",
+        "May your chai stay warm and your deadlines stay far away.",
+        "If I could wrap up a good day and put it in this jar, I would."
+      ],
+      vouchers: [ // CHECK WITH SRI — keep only promises you want to make.
+        ["One chai on Sri", "You choose the time. I’ll get the chai."],
+        ["Movie night captain", "You get the final pick for our group movie night."],
+        ["One vent session", "I’ll listen. Advice only if you ask for it."]
+      ],
+      hints: [
+        "Who’s holding your letter? Five letters before “bear”. 🧸",
+        "What does an audience shout when they want one more performance?",
+        "A three-letter nickname. Ask the person who sent you this surprise. 🎀"
+      ],
+      // CHECK WITH SRI — original clue “What did we call our second show? 🌸”
+      secondClue: "Ready for the next little surprise? 🌸",
+      scenes: [
+        ["11 December", "An early start", "Your parents came to see you and celebrated two days early. I love that your birthday got a little head start."],
+        ["12 December", "A secret in the middle", "The 12th had one job. Sit quietly between two celebrations and keep my secret. Meanwhile, here I was, putting a bow on a bear and wondering if you’d smile when you saw her."],
+        ["13 December", "One more time!", "Imagine our whole gang in the front row, clapping until the curtain goes up again. That’s me shouting, “Ek aur baar!” One celebration is never enough."]
+      ],
+      hearts: [
+        ["Chai break", "Let’s get the whole gang together for chai. You get the first biscuit, Komal. After that, I can’t promise anything about the rest of the packet.", "Chai for everyone. First biscuit for Komal."],
+        ["Movie night", "You choose the film for our hostel movie night. I’ll bring the popcorn. Let’s see how long we last before someone asks, “Yeh kaun hai?”", "Birthday girl’s pick. Snacks for all."], // CHECK WITH SRI — popcorn and hostel plans.
+        ["A sunset walk", "Let’s get everyone together before sunset. We can each add a song to the playlist and take the long way back to the hostel.", "One sunset. A song from each of us."]
+      ],
+      letters: [
+        // CHECK WITH SRI — original “Send me a single dot. That’s our little code now. When I see it, I’ll know you want some company. Until I get there, imagine me squeezing you a little too tight and asking, ‘Achha, ab batao, what did I miss?’”
+        ["you miss me", "Hostel mein bhi kabhi kabhi apne logon ki yaad aa jaati hai, na? Just text me “free hai?” We can find a quiet spot, call the gang for chai, or sit together and do absolutely nothing. Bas, tu aa jaana. ♡"],
+        ["you’re sad", "Komal, you can tell me the messy version. You can repeat yourself, cry halfway through, or sit quietly with me. You don’t have to make it funny at the end so I won’t worry. I love you on the quiet days too."],
+        ["you need a laugh", "Imagine the whole group trying to surprise you. Someone texts “Is Komal here yet?” in the chat you’re in. I reply “DELETE THAT” in the same chat. You, very kindly, type “No, carry on.”"],
+        // CHECK WITH SRI — original “Also, call me. I’ve been practising my stadium cheer.”
+        ["you feel unstoppable", "Quick, write down what you did and how proud you feel right now. Next time you doubt yourself, I want you to have evidence in your own handwriting. And please come tell me. I want to cheer for you."]
+      ],
+      wish: [
+        "Your parents got to celebrate you on the 11th, and I’ve been waiting for the 13th ever since. One celebration was never going to be enough for you, Komal.",
+        "You know what I’m looking forward to? All of us talking over each other, someone trying to get everyone into one picture, and you right in the middle of it, laughing.",
+        "Someday, when these hostel days are behind us, I hope we’re still finding excuses to get everyone together. I want to be the one sending “sab aa rahe ho na?” when we’re old.",
+        // CHECK WITH SRI — original “And here’s a little wish just from me. I hope the thing you’ve been quietly working towards finally happens this year. I can already picture how big your smile will be when you tell me.”
+        "And here’s a little wish just from me. May this year give you a hundred reasons to come running in with a huge smile and say, “Sri, sun na!” I want to hear every detail.",
+        "I’ve tucked a pass for the whole gang into this little surprise. You pick the day. I’ll get everyone together. And yes, birthday girl, you get first choice of everything.", // CHECK WITH SRI — coordinating the group.
+        "Happy birthday, Komal Thakur. I love you, and I’m so lucky I get to call you my best friend. 💖"
+      ]
+    };
+    // Static tags above are for link crawlers, which usually do not run scripts.
+    if (!CONFIG.features.linkPreview) {
+      document.querySelectorAll('meta[property^="og:"],meta[name^="twitter:"],meta[name="description"]').forEach(el=>el.remove());
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Nunito:wght@500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --plum:#532d4c; --ink:#67445d; --rose:#bd3867; --paper:#fffaf3;
+      --line:#efd1db; --script:"Caveat","Segoe Print","Bradley Hand",cursive;
+      --shadow:0 12px 34px #9d508116, 0 2px 5px #9646630b;
+    }
+    * { box-sizing:border-box }
+    body {
+      margin:0; font:600 1rem/1.55 "Nunito",ui-rounded,"Trebuchet MS",sans-serif;
+      color:var(--ink); background:#fce5ed; text-align:center;
+      -webkit-tap-highlight-color:transparent; overflow-wrap:anywhere;
+    }
+    button,input { font:inherit; color:inherit }
+    button { background:none; border:none; padding:0; cursor:pointer; touch-action:manipulation }
+    button:disabled { cursor:default }
+    button:focus-visible,input:focus-visible,summary:focus-visible { outline:3px solid #8d529b; outline-offset:4px }
+    :focus:not(:focus-visible),main:focus { outline:none }
+    button { transition:transform .22s,box-shadow .22s,background .2s }
+    button:active:not(:disabled) { transform:scale(.96) }
+    svg { display:block; overflow:visible }
+    .icons { position:absolute; width:0; height:0; overflow:hidden }
+    .icon { width:22px; height:22px; flex:none; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round }
+    h1,h2,h3,p,figure { margin:0 }
+    h1,h2,h3,.script { font:700 2rem/1.07 var(--script); color:var(--plum) }
+    h1 { font-size:clamp(3.5rem,8vw,5.5rem); letter-spacing:-.035em; text-wrap:balance }
+    h2 { font-size:clamp(2.3rem,6vw,3.4rem) }
+    [hidden] { display:none!important }
+    .sky,#effects,.dust { position:fixed; inset:0; pointer-events:none; overflow:hidden }
+    .sky {
+      z-index:-1;
+      background:radial-gradient(ellipse at 50% 52%,#fff9eec9 3%,transparent 57%),
+        radial-gradient(ellipse at 4% 8%,#dcd6ff 0%,transparent 51%),
+        radial-gradient(ellipse at 98% 68%,#f8cfe1,transparent 49%),
+        linear-gradient(155deg,#fce0ef 18%,#ffe8dd 68%,#f7ddef);
+    }
+    .sky::after { content:""; position:absolute; inset:0; opacity:.055; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E"); background-size:170px }
+    .clouds { position:absolute; bottom:-2px; left:0; width:100%; height:clamp(135px,24vw,39vh) }
+    .balloon { position:absolute; width:clamp(65px,9vw,154px); animation:float 6s ease-in-out infinite }
+    .left { left:7%; top:24%; rotate:-12deg }
+    .right { right:6%; top:41%; rotate:10deg; animation-delay:-2s; width:clamp(72px,10vw,169px) }
+    .extra { display:none }
+    .party .extra { display:block }
+    .extra.a { top:48%; left:15%; width:7vw; rotate:9deg; animation-delay:-3s }
+    .extra.b { top:15%; right:16%; width:8vw; rotate:-11deg; animation-delay:-4s }
+    .dust span,.glint { position:absolute; animation:twinkle 3s ease-in-out infinite; line-height:1 }
+    #effects { z-index:5; width:100%; height:100% }
+    .page { min-height:100vh; min-height:100svh; display:flex; flex-direction:column }
+    header { width:min(100%,1300px); margin:0 auto; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding:28px 5% 10px }
+    .date { display:flex; align-items:center; gap:9px; font-size:1.62rem; letter-spacing:-.03em; justify-self:start; white-space:nowrap }
+    .date svg { width:39px; height:34px; rotate:-10deg }
+    .music { justify-self:end; width:45px; height:45px; border-radius:50%; display:grid; place-items:center; background:#fff9; color:var(--plum); border:1px solid #fff; box-shadow:0 3px 7px #8e37740c }
+    .music[aria-pressed=true] { color:white; background:#c24576; border-color:transparent }
+    .music[aria-pressed=true] .mute { display:none }
+    nav { display:flex; align-items:center; justify-content:center; gap:4px }
+    nav button { display:grid; place-items:center; min-width:44px; height:46px; position:relative }
+    nav span { display:grid; place-items:center; border-radius:50%; background:#ffffff96; width:35px; height:35px; color:#947185; font-size:.9rem; font-weight:900; border:1.5px solid #fff }
+    nav .icon { width:18px; height:18px }
+    nav button.done span { color:var(--rose); background:#fffaf5 }
+    nav button[aria-current] span { color:white; background:#ce4979; box-shadow:0 0 0 4px #fff9,0 4px 8px #bb56803d; border:0 }
+    nav i { width:clamp(16px,3vw,46px); border-bottom:2px dashed #c785a6a6 }
+    main { width:100%; margin:auto; padding:28px 20px; display:grid; grid-template-columns:minmax(0,1fr); justify-items:center }
+    main.enter > section { animation:enter .5s both }
+    section { width:min(100%,650px) }
+    footer { padding:16px 12px max(22px,env(safe-area-inset-bottom)); color:#886178; font-size:.84rem; font-weight:700 }
+    footer b { font:700 1.4rem var(--script); color:#a53961; margin-left:2px }
+    .bounce { color:#d44370; display:inline-block; animation:bounce 2.4s ease-in-out infinite }
+    .hero { width:min(100%,370px,47vh); margin:0 auto 4px; position:relative }
+    .hero svg { width:100%; aspect-ratio:360/228 }
+    .hero .glint { color:white; font-size:1.6rem; left:20%; top:39% }
+    .hero .glint:last-child { left:76%; top:26%; animation-delay:-1s }
+    .gate { max-width:475px }
+    .gate h1 { display:flex; align-items:center; justify-content:center; gap:.12em; margin:0 0 8px; line-height:1.1 }
+    .scribble { width:.71em; height:.73em; transform:translateY(.07em); color:#ed6084; rotate:9deg }
+    .lead { font-size:clamp(1.05rem,3.3vw,1.25rem); font-weight:800; color:#663752; text-wrap:balance; line-height:1.4 }
+    .sub { margin:4px auto 0; max-width:420px; text-wrap:balance }
+    form { width:min(100%,355px); margin:25px auto 0; position:relative }
+    .field { display:flex; align-items:center; background:#fffdfbe8; padding:0 6px 0 18px; gap:12px; border-radius:20px; border:1.5px solid #ebc3cf; box-shadow:0 4px 9px #b25d7710; color:#ae6c85 }
+    .field:focus-within { border-color:#cd4b7b; box-shadow:0 0 0 4px #ffb3cf4f }
+    .field input { background:transparent; color:var(--plum); min-width:0; flex:1; font-size:16px; border:none; outline:none; height:55px; padding:0 }
+    input::placeholder { color:#99768a; opacity:1 }
+    .field button { display:grid; place-items:center; width:44px; height:44px }
+    .primary {
+      display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:56px;
+      padding:13px 30px; color:white; background:linear-gradient(#db5480,#c93e70);
+      box-shadow:inset 0 1px 2px #ffb6cb,0 4px 0 #ad325e,0 9px 17px #be39632c;
+      border-radius:19px; font-weight:900; font-size:1.06rem; margin-top:24px;
+    }
+    form .primary { width:100%; margin-top:13px }
+    .hint { color:#93325e; font-weight:800; font-size:.92rem; margin-top:15px }
+    .hint:empty { display:none }
+    .shake { animation:shake .4s }
+    .kicker { display:flex; align-items:center; gap:10px; justify-content:center; color:#a53861; font-size:.76rem; letter-spacing:.17em; font-weight:900; text-transform:uppercase; margin-bottom:8px }
+    .kicker::before,.kicker::after { content:"✦"; font-size:1rem; letter-spacing:0; color:#ce6083 }
+    .intro { max-width:460px; margin:15px auto 22px; text-wrap:pretty; font-size:1.06rem }
+    .paper::before { content:""; position:absolute; width:38%; height:25px; left:31%; top:-10px; background:repeating-linear-gradient(45deg,#f7bfd1aa 0 6px,#fff4 6px 12px),#f8bac6bb; transform:rotate(3deg) }
+    .clue { font-weight:800; font-size:.92rem; padding:12px 16px; color:#95355a; margin:4px auto 0; display:block }
+    .hint { text-wrap:balance; padding-bottom:8px }
+    .rewind,.us { max-width:490px }
+    .rewind .intro,.us .intro { margin:9px auto 17px; max-width:400px; text-wrap:balance }
+    .showcase { border:6px solid #fff7ec; border-radius:105px 105px 19px 19px; overflow:hidden; width:min(100%,435px); margin:0 auto; box-shadow:0 8px 0 #d68189,0 16px 24px #784c7026; background:#fff9e9; position:relative; isolation:isolate }
+    .showcase svg { width:100% }
+    .scenery { animation:rise .62s both }
+    .curtain { transform-box:fill-box; animation:draw .64s cubic-bezier(.2,.8,.25,1) both }
+    .curtain.r { animation-name:drawRight }
+    .theatre-dates { display:flex; justify-content:center; gap:10px; margin:21px 0 15px }
+    .theatre-dates button { min-height:44px; padding:6px 15px; border-radius:15px; background:#fff9; color:#7b425b; font-size:.92rem; font-weight:900; white-space:nowrap }
+    .theatre-dates button[aria-current] { color:white; background:#ba4068; box-shadow:0 3px 0 #98294f }
+    .scene-copy { max-width:435px; margin:auto; text-wrap:pretty }
+    .scene-copy h2 { font-size:clamp(2rem,6vw,2.6rem); margin-bottom:7px }
+    .scene-copy p { animation:enter .35s both }
+    .password-stamp { margin:13px auto 0; border:1.5px dashed #c96886; width:fit-content; padding:5px 16px; color:#863459; font-weight:800; background:#fff7e5; border-radius:9px; font-size:.92rem }
+    .password-stamp strong { letter-spacing:.1em; text-transform:uppercase }
+    .hearts { display:flex; justify-content:center; gap:clamp(7px,3vw,22px); margin:17px auto 19px }
+    .heart { width:min(30%,125px); position:relative; color:#69324d; font-size:.9rem; font-weight:900; align-self:flex-start; line-height:1.24 }
+    .heart svg { width:100%; aspect-ratio:110/100; filter:drop-shadow(0 6px 3px #81436723); animation:bob 3s infinite }
+    .heart:nth-child(2) svg { animation-delay:-1s }
+    .heart:nth-child(3) svg { animation-delay:-2s }
+    .heart span { display:block; margin-top:7px }
+    .heart[aria-pressed=true] span { color:#9e1b4b; text-decoration:underline 2px; text-underline-offset:4px }
+    .heart[aria-pressed=true] svg { filter:drop-shadow(0 0 6px #e3578eaa); scale:1.06 }
+    .ticket { max-width:420px; margin:22px auto 0 }
+    .ticket img { display:block; width:100%; filter:drop-shadow(0 5px 6px #933e611b); border-radius:13px }
+    .ticket a { display:inline-flex; color:#962c56; align-items:center; font-weight:900; padding:10px 12px; min-height:44px; text-underline-offset:4px }
+    .ticket small { display:block; font-weight:700; text-wrap:balance }
+    .us .next { margin-top:16px }
+    .party .ticket { margin-top:32px }
+    .party .ticket h2 { font-size:2.4rem; margin:0 0 12px }
+    @keyframes draw { from { transform:translateX(37%) } to { transform:translateX(0) } }
+    @keyframes drawRight { from { transform:translateX(-37%) } to { transform:translateX(0) } }
+    @keyframes rise { from { opacity:.1; transform:translateY(18px) } to { opacity:1; transform:translateY(0) } }
+    @media(max-width:370px) {
+      .theatre-dates { gap:6px }
+      .theatre-dates button { padding:6px 12px }
+      .heart { font-size:.85rem }
+    }
+    .note,.paper { background:#fffbf4; position:relative; box-shadow:var(--shadow); border-radius:18px }
+    .note { padding:23px; width:min(100%,480px); margin:0 auto; text-wrap:pretty }
+    .note h3 { margin-bottom:10px }
+    .note p,.message { animation:enter .35s both }
+    .envelopes { width:min(100%,510px); display:grid; grid-template-columns:repeat(2,1fr); gap:22px 20px; margin:24px auto 10px }
+    .envelope { display:grid; justify-items:center; align-content:start; gap:9px; font-weight:800; line-height:1.3; color:var(--plum); font-size:1.05rem }
+    .envelope svg { width:88%; filter:drop-shadow(0 7px 5px #7b435221); transition:transform .3s }
+    .envelope:nth-child(odd) svg { rotate:-4deg }
+    .envelope:nth-child(even) svg { rotate:3deg }
+    dialog { width:min(89%,430px); padding:0; background:transparent; border:none; color:inherit; overflow-y:auto; max-height:88svh; border-radius:18px }
+    dialog::backdrop { background:#45214052; backdrop-filter:blur(5px) }
+    .message { background:var(--paper); padding:38px 26px 25px; border-radius:18px; box-shadow:var(--shadow) }
+    .message h2 { font-size:2.25rem; margin:10px 0 17px }
+    .message p { text-align:left; line-height:1.7 }
+    .small { margin-top:17px; color:#a63360; font-weight:800; padding:10px 16px; text-decoration:underline; text-underline-offset:5px }
+    .clock { display:flex; justify-content:center; gap:clamp(7px,2vw,18px); margin:30px auto }
+    .clock div { padding:12px 4px; background:#fffc; border-radius:17px; width:min(23%,98px); box-shadow:var(--shadow); font-weight:800; font-size:.84rem }
+    .clock b { display:block; font-size:clamp(1.7rem,7vw,2.7rem); font-variant-numeric:tabular-nums; color:var(--rose) }
+    #beat { font:700 clamp(10rem,38vmin,24rem)/1 var(--script); color:var(--rose); text-shadow:0 8px #fff9; padding-bottom:.13em }
+    .pulse { animation:pulse .95s ease-out }
+    .party h1 { font-size:clamp(3.8rem,9.7vw,7rem); line-height:.96; margin-bottom:15px }
+    .party h1 span { display:block; color:var(--rose) }
+    .party h1 small { font-size:.55em; vertical-align:middle }
+    .cake { display:block; width:min(84%,340px); margin:0 auto; color:#9f3457; font-weight:900 }
+    .cake svg { width:100%; aspect-ratio:320/245 }
+    .flame { animation:flicker .72s ease-in-out infinite alternate; transform-box:fill-box; transform-origin:center bottom }
+    .smoke { opacity:0 }
+    .out .flame { display:none }
+    .out .smoke { animation:smoke 1.5s both }
+    .paper { width:min(100%,550px); margin:52px auto 0; padding:37px clamp(21px,5vw,44px); text-align:left; line-height:1.75; border-radius:5px; background:linear-gradient(90deg,#fffbf4,#fffdf8,#fffbf4) }
+    .paper p { margin-top:15px }
+    .paper .signature { margin:24px 0 0; font-size:2.15rem; color:#ae3b61 }
+    .typing::after { content:""; border-right:2px solid #bf3e75; animation:twinkle .7s infinite }
+    .preview { margin:10px auto 0; display:flex; justify-content:center; gap:8px; flex-wrap:wrap; font-size:14px }
+    .preview button { background:#fff9; border-radius:20px; min-height:40px; padding:5px 13px }
+    @media (hover:hover) {
+      .primary:hover { transform:translateY(-2px); filter:brightness(1.05) }
+      .music:hover,nav button:enabled:hover,.cake:hover { transform:scale(1.05) }
+      .envelope:hover svg,.heart:hover { transform:translateY(-6px) }
+    }
+    @media(max-width:760px) {
+      header { padding:17px 18px 0 }
+      nav { gap:0 }
+      nav i { width:13px }
+      nav span { width:31px; height:31px }
+      .date { font-size:0; gap:0 }
+      .music { width:41px; height:41px }
+      .date svg { width:36px }
+      .left { left:-26px; top:18% }
+      .right { right:-32px; top:34% }
+      .extra.a,.extra.b { width:50px; opacity:.65 }
+      .extra.a { left:-18px; top:52% }
+      .extra.b { right:-19px; top:11% }
+      .clouds { height:18vh; width:125%; left:-12.5% }
+      main { padding:25px 22px }
+      .hero { width:min(88%,38vh) }
+      body.reading .balloon { opacity:.3 }
+      .gate h1 { font-size:clamp(3.7rem,14vw,4.6rem) }
+      footer { padding-top:6px }
+      .envelopes { gap:25px 14px }
+      .envelope { font-size:.97rem }
+    }
+    @media(max-width:540px) {
+      .intro { font-size:1rem }
+      .dust span:nth-child(3n) { display:none }
+      .reading .dust { opacity:.52 }
+      .sub { font-size:.96rem }
+      .primary { padding-inline:22px }
+    }
+    @media(max-height:740px) {
+      header { padding-top:10px }
+      .hero { width:min(85%,34vh) }
+      main { padding-block:15px }
+      form { margin-top:16px }
+      footer { padding-block:8px }
+    }
+    @media(max-width:360px) {
+      header { padding-inline:10px }
+      nav i { width:7px }
+      nav button { min-width:40px }
+      .gate h1 { font-size:3.2rem }
+      main { padding-inline:16px }
+    }
+    @keyframes enter { from { opacity:0; transform:translateY(14px) } to { opacity:1; transform:translateY(0) } }
+    @keyframes shake { 20%,60% { transform:translateX(7px) rotate(1deg) } 40%,80% { transform:translateX(-7px) rotate(-1deg) } }
+    @keyframes twinkle { 0%,100% { opacity:.28; transform:scale(.6) } 50% { opacity:1; transform:scale(1.05) } }
+    @keyframes bounce { 0%,36%,100% { transform:translateY(0) } 13% { transform:translateY(-5px) } 24% { transform:translateY(-1px) } }
+    @keyframes bob { 50% { transform:translateY(-5px) } }
+    @keyframes float { 0%,100% { transform:translateY(-8px) rotate(-4deg) } 50% { transform:translateY(13px) rotate(4deg) } }
+    @keyframes pulse { 0% { opacity:.2; transform:scale(.6) } 18%,46% { transform:scale(1.15) } 30%,70%,100% { opacity:1; transform:scale(1) } }
+    @keyframes flicker { to { transform:scale(.93,1.13) skewX(-7deg) } }
+    @keyframes smoke { 10% { opacity:.7 } 100% { opacity:0; transform:translateY(-33px) } }
+    .soft, .ticket .share, .actions button, .actions a {
+      display:inline-flex; align-items:center; justify-content:center; min-height:44px;
+      padding:9px 16px; margin:5px 3px; border:1px solid #df94ac; border-radius:16px;
+      background:#fff8fa; color:#963359; font-weight:800; text-decoration:none;
+    }
+    .storage { color:#7d405f; font-size:.87rem; margin:8px auto 0; max-width:345px; padding:0 15px }
+    .toast { position:fixed; bottom:max(22px,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); width:max-content; max-width:90%; padding:13px 20px; border-radius:20px; background:#713650; color:white; z-index:8; pointer-events:none; box-shadow:var(--shadow) }
+    .toast:empty,.mic-note:empty,.status:empty { display:none }
+    .kiss { position:fixed; z-index:6; color:#d34176; pointer-events:none; animation:fly 1.6s ease-out both }
+    @keyframes fly { to { transform:translate(var(--dx),-160px) rotate(35deg); opacity:0 } }
+    .date button { min-width:40px; min-height:44px; display:grid; place-items:center }
+    button.hero { display:block }
+    .ask { font-size:.95rem; margin:12px auto 0; font-weight:800; color:#913358 }
+    .theatre-dates { flex-wrap:wrap; gap:6px }
+    .theatre-dates button { padding-inline:12px }
+    .album { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:21px 15px; padding:14px 5px; perspective:900px }
+    .polaroid { aspect-ratio:4/5; position:relative; rotate:-3deg; transition:transform .45s; transform-style:preserve-3d; -webkit-transform-style:preserve-3d }
+    .polaroid:nth-child(even) { rotate:3deg }
+    .polaroid[aria-pressed=true] { transform:rotateY(180deg) }
+    .polaroid:active:not(:disabled) { scale:.97 }
+    .polaroid > span { position:absolute; inset:0; background:#fffdfa; padding:9px; box-shadow:0 5px 13px #86526024; backface-visibility:hidden; -webkit-backface-visibility:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; border-radius:4px }
+    .polaroid img { width:100%; height:84%; object-fit:cover }
+    .polaroid b { font:700 1.2rem var(--script) }
+    .polaroid .back { transform:rotateY(180deg); font-size:.97rem; overflow:auto; justify-content:safe center; background:#fff8de }
+    .album .solo { grid-column:span 2; width:62%; justify-self:center }
+    .ticket img { -webkit-touch-callout:default; user-select:auto }
+    .ticket small { padding:2px 7px }
+    .giftbox { margin:32px auto 0; max-width:500px; padding:22px clamp(14px,4vw,30px); background:#fffaf5f2; border:2px solid white; border-radius:23px; box-shadow:var(--shadow) }
+    .giftbox h2 { font-size:2.55rem; margin-bottom:8px }
+    .giftbox p,.mic-note { text-wrap:pretty }
+    .jar { display:block; margin:11px auto; width:125px; transition:transform .2s }
+    .jar svg { width:100%; filter:drop-shadow(0 5px 4px #8f566e1c) }
+    .slip { padding:14px; border-radius:6px; background:#fff1c8; font-weight:800; transform:rotate(-1deg) }
+    .voucher { position:relative; margin-top:16px; display:grid; place-items:center; width:100%; border:2px dashed #cc7996; background:#fff1d7; border-radius:16px; min-height:110px; overflow:hidden; padding:10px }
+    .voucher canvas { position:absolute; inset:0; width:100%; height:100%; touch-action:none; cursor:crosshair }
+    .voucher strong { display:block; font-size:1.15rem; color:#a03559 }
+    .voucher .under { visibility:hidden }
+    .slip.enter { animation:enter .32s both }
+    .voucher.found .under { visibility:visible; animation:enter .32s }
+    .voucher.found { cursor:default }
+    .reply textarea { display:block; margin:10px auto; width:100%; min-height:100px; resize:vertical; border:1px solid #e7b9ca; background:#fff; color:var(--ink); border-radius:13px; font:inherit; font-size:16px; padding:12px }
+    .reactions { display:flex; flex-wrap:wrap; justify-content:center; gap:4px; margin:12px auto }
+    .reactions button { font-size:1.5rem; width:44px; height:44px; border-radius:50%; border:2px solid transparent }
+    .reactions [aria-pressed=true] { background:#ffdbe9; border-color:#dc7699 }
+    .actions a,.actions .send { color:white; background:#b53565; border-color:#b53565 }
+    .actions a[aria-disabled=true] { opacity:.58; pointer-events:none }
+    .reply small,.status,.mic-note { display:block; max-width:370px; margin:7px auto; font-size:.9rem; color:#824060 }
+    .drape-in { position:fixed; inset:0; display:flex; pointer-events:none; z-index:4; overflow:hidden }
+    .drape-in i { width:50%; height:100%; background:repeating-linear-gradient(90deg,#fca9bd 0%,#ffe7e4 10%,#ec839f 17%); border-bottom:8px solid #ffe399; border-radius:0 0 80% 0; animation:swish .44s ease-out forwards }
+    .drape-in i+i { transform:scaleX(-1); animation-name:swishR }
+    @keyframes swish { to { transform:translateX(-101%) } }
+    @keyframes swishR { to { transform:translateX(101%) scaleX(-1) } }
+    .scenery,.curtain { animation-duration:.46s }
+    .no-curtains .curtain { animation:none }
+    @media(max-width:540px) {
+      .ticket a { margin:0 }
+      .theatre-dates button { padding-inline:9px; font-size:.85rem }
+      .sky::after { display:none }
+      .ticket { max-width:100% }
+      .hero { width:min(88%,44svh) }
+      .date button { min-width:36px }
+    }
+    @media(max-height:665px) {
+      .gate .hero { width:min(74%,30vh) }
+      .gate h1 { font-size:3.35rem }
+      .gate .clue { padding:8px; min-height:44px }
+      .gate form { margin-top:12px }
+      .gate .lead { font-size:1.02rem }
+      .gate .sub { font-size:.93rem }
+      .gate .hint { margin-top:0 }
+      main { padding-block:9px }
+      .gate .field input { height:49px }
+      .gate .primary { min-height:49px }
+    }
+    .photo-tool { width:min(92%,435px); margin:7px auto 0; font-size:.94rem; padding:7px 12px; border-radius:15px; background:#fffb }
+    .photo-tool summary { cursor:pointer; padding:6px; color:#933859; font-weight:800 }
+    .photo-tool input,.photo-tool textarea { padding:8px; font-size:16px; width:100%; min-width:0; color:var(--ink); border:1px solid var(--line); border-radius:10px }
+    .photo-tool label { display:flex; align-items:center; gap:8px; margin:9px auto }
+    .photo-tool img { width:60px; height:60px; object-fit:cover; border-radius:5px }
+    .photo-tool p { margin:10px auto }
+    .voucher:active:not(:disabled) { transform:none }
+    .wish .line { display:grid }
+    .paper h2 { padding-right:83px }
+    .skip { position:absolute; right:8px; top:14px; margin:0; font-size:.84rem }
+    .wish .line > span { grid-area:1/1 }
+    .wish .spacer { visibility:hidden }
+    .wish .typing { align-self:start }
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after { animation:none!important; transition:none!important }
+    }
+  </style>
+</head>
+<body>
+  <!-- Reusable, hand-drawn stickers. Everything except Google Fonts is inline. -->
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="fur" x2="0" y2="1">
+        <stop stop-color="#ffddb0"/><stop offset="1" stop-color="#eda978"/>
+      </linearGradient>
+      <linearGradient id="pink" x2=".4" y2="1">
+        <stop stop-color="#ffb1c9"/><stop offset="1" stop-color="#f97096"/>
+      </linearGradient>
+      <radialGradient id="ballshine" cx=".31" cy=".21" r=".85">
+        <stop stop-color="white" stop-opacity=".79"/><stop offset=".52" stop-color="white" stop-opacity=".05"/><stop offset=".95" stop-color="#c45596" stop-opacity=".12"/>
+      </radialGradient>
+      <g id="bow" stroke="#ab4161" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="url(#pink)">
+        <path d="M28 21Q26 41 14 50L14 39 4 41Q17 30 20 19M32 20Q36 41 48 48L47 37 56 38Q42 28 40 16"/>
+        <path d="M28 15C3 -11 2 6 2 18S6 33 28 22M32 15C58 -10 58 4 58 17S52 31 32 22"/>
+        <path d="M13 14L26 18M46 13L34 18" fill="none"/>
+        <rect x="24" y="12" width="13" height="14" rx="5"/>
+        <path d="M8 10Q8 5 13 7M49 6L51 8" stroke="#fff1ee" fill="none" stroke-width="3"/>
+      </g>
+      <path id="heart" d="M0 17C-5 12-24 1-17-11Q-10-22 0-12Q12-22 18-10C23 1 7 13 0 17Z" fill="currentColor"/>
+      <g id="star" stroke="#d49446" stroke-width="2.5" fill="#ffe681" stroke-linejoin="round">
+        <path d="M-4-19Q0-27 4-18L9-10 19-9Q28-8 22-1L15 7 16 17Q17 25 9 21L0 16-10 21Q-18 24-16 15L-15 6-22-2Q-28-10-18-10L-9-11Z"/>
+        <path d="M-7-5L-2-12" stroke="#fff8ce" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="flower" stroke="#bd7392" stroke-width="2">
+        <path fill="#fffaf4" d="M-8-9C-9-28 11-28 9-9C25-15 31 5 12 6C24 21 3 30 0 13C-7 30-24 18-13 6C-32 5-24-16-8-9Z"/>
+        <circle fill="#ffdb75" r="7"/>
+      </g>
+      <g id="head" stroke="#7d493e" stroke-width="3.7" stroke-linejoin="round">
+        <g fill="url(#fur)">
+          <circle cx="-63" cy="-45" r="29"/><circle cx="63" cy="-45" r="29"/>
+          <g fill="#e79379" stroke-width="2.5"><circle cx="-63" cy="-45" r="16"/><circle cx="63" cy="-45" r="16"/></g>
+          <path d="M-85 4Q-78-64-7-65Q-11-70-7-74Q-3-77 5-69Q8-79 13-76Q17-73 14-64Q76-59 84 2C96 72-92 81-85 4Z"/>
+        </g>
+        <path d="M-59-31Q-46-50-22-52" stroke="#ffebc3" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <g stroke="none">
+          <ellipse cy="23" rx="32" ry="23" fill="#fff2d7"/>
+          <g fill="#f88887"><ellipse cx="-54" cy="21" rx="15" ry="9"/><ellipse cx="54" cy="21" rx="15" ry="9"/></g>
+          <g fill="#542f2d">
+            <ellipse cx="-36" cy="4" rx="7.6" ry="9"/><ellipse cx="36" cy="4" rx="7.6" ry="9"/>
+            <path d="M-9 14C-10 5 10 5 9 14Q0 26-9 14"/>
+          </g>
+          <g fill="#fffaf4"><circle cx="-38" cy="1" r="2.7"/><circle cx="34" cy="1" r="2.7"/></g>
+        </g>
+        <path d="M0 18V24M-12 25Q-6 33 0 24Q6 33 12 25" fill="none" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-60 19L-62 23M-52 19L-54 23M52 19L50 23M60 19L58 23" stroke="#ffd6bc" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <symbol id="bear" viewBox="0 0 360 228">
+        <ellipse cx="180" cy="210" rx="124" ry="11" fill="#ce7086" opacity=".19"/>
+        <g stroke="#7d493e" stroke-width="3.5" stroke-linejoin="round">
+          <ellipse cx="180" cy="155" rx="70" ry="54" fill="url(#fur)"/>
+          <use href="#head" transform="translate(178 95) rotate(-5)"/>
+          <use href="#bow" transform="translate(220 20) rotate(19) scale(.9)"/>
+          <g transform="rotate(4 180 170)" stroke="#b55770" stroke-width="3">
+            <rect x="114" y="129" width="132" height="82" rx="10" fill="#ffbfd0"/>
+            <path d="M117 206L172 161Q180 154 188 162L243 206" fill="#ffdae2"/>
+            <path d="M116 134L173 174Q180 179 187 174L244 134Q243 129 235 129H124Q117 129 116 134Z" fill="#ffedf0"/>
+            <use href="#heart" transform="translate(180 172) scale(.86)" color="#f3547b" stroke="#aa345b"/>
+            <path d="M170 166Q172 162 175 164" stroke="white" fill="none" stroke-linecap="round"/>
+          </g>
+          <g fill="url(#fur)">
+            <ellipse cx="117" cy="148" rx="23" ry="18" transform="rotate(29 117 148)"/>
+            <ellipse cx="244" cy="147" rx="23" ry="18" transform="rotate(-24 244 147)"/>
+            <ellipse cx="102" cy="183" rx="26" ry="32" transform="rotate(-27 102 183)"/>
+            <ellipse cx="258" cy="183" rx="26" ry="32" transform="rotate(27 258 183)"/>
+          </g>
+          <g stroke="none" fill="#f3938a">
+            <ellipse cx="101" cy="190" rx="13" ry="14"/><ellipse cx="259" cy="190" rx="13" ry="14"/>
+            <circle cx="85" cy="176" r="4"/><circle cx="94" cy="169" r="4"/><circle cx="104" cy="170" r="4"/>
+            <circle cx="275" cy="176" r="4"/><circle cx="266" cy="169" r="4"/><circle cx="256" cy="170" r="4"/>
+          </g>
+        </g>
+        <use href="#star" transform="translate(45 95) rotate(-18) scale(.81)"/>
+        <use href="#flower" transform="translate(65 190) rotate(-23) scale(.82)"/>
+        <use href="#flower" transform="translate(296 70) rotate(18) scale(.59)"/>
+        <use href="#heart" color="#f77599" transform="translate(64 40) rotate(-22) scale(.61)"/>
+        <use href="#heart" color="#fc89ac" transform="translate(312 123) rotate(20) scale(.72)"/>
+        <use href="#star" transform="translate(289 188) rotate(14) scale(.62)"/>
+        <path d="M74 125l-12 1m16 12-9 7M282 96l8-5m-4 15 9 1" fill="none" stroke="#ad6581" stroke-linecap="round" stroke-width="3.7"/>
+      </symbol>
+      <symbol id="friends" viewBox="0 0 320 235">
+        <use href="#head" transform="translate(112 85) rotate(-11) scale(.56)"/>
+        <use href="#head" transform="translate(209 84) rotate(12) scale(.54)"/>
+        <use href="#head" transform="translate(62 150) rotate(-12) scale(.55)"/>
+        <use href="#head" transform="translate(256 150) rotate(12) scale(.55)"/>
+        <use href="#head" transform="translate(160 153) scale(.68)"/>
+        <use href="#bow" transform="translate(185 104) rotate(20) scale(.57)"/>
+        <use href="#heart" color="#f25e88" transform="translate(161 31) scale(.69)"/>
+        <use href="#star" transform="translate(48 63) scale(.48)"/>
+        <use href="#star" transform="translate(269 62) scale(.48)"/>
+      </symbol>
+      <g id="balloon">
+        <path d="M70 165C97 212 31 230 59 275S50 322 42 334" stroke="#b87796" stroke-width="1.7" fill="none"/>
+        <path d="M70 166C31 154-1 94 7 55C22-14 122-12 134 60C141 99 106 155 70 166Z" fill="currentColor"/>
+        <path d="M70 166C31 154-1 94 7 55C22-14 122-12 134 60C141 99 106 155 70 166Z" fill="url(#ballshine)" stroke="white" stroke-opacity=".55" stroke-width="2"/>
+        <path d="M26 65Q26 42 45 29M25 82L26 86" stroke="#fffc" stroke-width="9" stroke-linecap="round" fill="none"/>
+        <path d="M70 160L61 177Q70 181 81 177Z" fill="currentColor"/>
+        <use href="#bow" transform="translate(57 156) rotate(5) scale(.5)"/>
+      </g>
+      <symbol id="cake" viewBox="0 0 320 245">
+        <ellipse cx="160" cy="222" rx="136" ry="17" fill="#bf7183" opacity=".21"/>
+        <g stroke="#99516a" stroke-width="3.5" stroke-linejoin="round">
+          <ellipse cx="160" cy="206" rx="135" ry="25" fill="#d2bafa"/>
+          <ellipse cx="160" cy="201" rx="136" ry="24" fill="#fff6fb"/>
+          <path d="M51 97V184C51 222 269 222 269 184V97Z" fill="#ffafbb"/>
+          <path d="M51 134C51 168 269 168 269 134V156C269 190 51 190 51 156Z" fill="#fff2ce" stroke-width="2"/>
+          <path d="M48 93C48 53 272 53 272 93V116Q269 134 253 124Q243 116 239 135Q234 155 218 141Q210 122 197 139Q180 153 170 133Q160 120 152 138Q140 161 126 138Q120 122 110 131Q95 147 85 127Q80 114 72 127Q48 141 48 112Z" fill="#fff7e7"/>
+          <ellipse cx="160" cy="92" rx="112" ry="26" fill="#fff0e1" stroke="#d78f91" stroke-width="2"/>
+          <g fill="#653247" stroke="none"><circle cx="132" cy="181" r="5"/><circle cx="188" cy="181" r="5"/></g>
+          <path d="M150 185Q160 197 170 185" fill="none" stroke-linecap="round"/>
+          <path d="M107 183h9m88 0h9" stroke="#ec718b" stroke-width="8" stroke-linecap="round"/>
+          <path d="M73 88l7 3m147 4 8-5m-102 11-6-4m55-19 5 3" fill="none" stroke="#f17998" stroke-linecap="round" stroke-width="5"/>
+          <path d="M86 102l6-3m92 7 5-3m-59-24 7-3m108 9 7 3" fill="none" stroke="#ab88dc" stroke-linecap="round" stroke-width="5"/>
+        </g>
+        <use href="#candle" transform="translate(108 49)" color="#bfa5fd"/>
+        <use href="#candle" transform="translate(160 42)" color="#ff83a2"/>
+        <use href="#candle" transform="translate(212 49)" color="#ffce69"/>
+      </symbol>
+      <g id="candle">
+        <rect x="-8" width="16" height="49" rx="4" fill="currentColor" stroke="#965569" stroke-width="3"/>
+        <path d="M-5 13L5 5M-5 28L5 20M-5 43L5 35" stroke="#fff9" stroke-width="5"/>
+        <path d="M0 0V-9" stroke="#633d45" stroke-width="3"/>
+        <g class="flame">
+          <path d="M0-6Q-21-9 0-36Q21-9 0-6Z" fill="#ffb42c" stroke="#ed8437" stroke-width="2.5"/>
+          <path d="M0-8Q-10-10 0-24Q10-10 0-8" fill="#fff7aa"/>
+        </g>
+        <path class="smoke" d="M0-8C-17-19 13-25-1-36" stroke="#927889" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      </g>
+    </defs>
+  </svg>
+  <div class="sky" aria-hidden="true">
+    <div class="dust"></div>
+    <svg class="balloon left" viewBox="0 0 140 340" color="#fc99b9"><use href="#balloon"/></svg>
+    <svg class="balloon right" viewBox="0 0 140 340" color="#c5a1fa"><use href="#balloon"/></svg>
+    <svg class="balloon extra a" viewBox="0 0 140 340" color="#ffce72"><use href="#balloon"/></svg>
+    <svg class="balloon extra b" viewBox="0 0 140 340" color="#ff91ae"><use href="#balloon"/></svg>
+    <svg class="clouds" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#fff9f5" opacity=".51" d="M0 20Q112 1 152 110Q266 55 326 173Q450 142 485 230Q632 167 723 272Q846 201 924 238Q979 143 1111 173Q1159 62 1266 110Q1313 9 1440 34V320H0Z"/>
+      <path fill="#fff8f3" opacity=".8" d="M0 106Q87 90 122 188Q235 118 302 243Q376 207 444 274Q551 235 630 292Q728 260 806 295Q906 247 983 267Q1054 192 1152 228Q1209 152 1302 183Q1342 109 1440 113V320H0Z"/>
+      <path fill="#fffcf6" d="M0 207Q75 163 173 261Q248 211 349 288Q484 241 531 307Q714 292 911 305Q1006 253 1098 288Q1174 215 1279 258Q1360 170 1440 202V320H0Z"/>
+    </svg>
+  </div>
+  <canvas id="effects" aria-hidden="true"></canvas>
+  <div class="page">
+    <header>
+      <div class="date script"><svg viewBox="0 0 60 52" aria-hidden="true"><use href="#bow"/></svg>13 December</div>
+      <nav aria-label="Birthday chapters"></nav>
+      <button class="music" aria-label="Play music" title="Play music" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="5.6" cy="18.4" rx="3.4" ry="2.6"/><ellipse cx="16.6" cy="16.4" rx="3.4" ry="2.6"/>
+          <path class="mute" d="M3 3l18 18" stroke-width="2.4"/>
+        </svg>
+      </button>
+    </header>
+    <div class="preview" hidden></div>
+    <small class="storage" hidden role="status">I can only keep your place while this page stays open. ♡</small>
+    <div class="toast" role="status"></div>
+    <main tabindex="-1"><noscript>Please enable JavaScript to open Sri’s surprise. 🎀</noscript></main>
+    <footer>made with love <span class="bounce">♥</span> by <b>Sri</b></footer>
+  </div>
+  <dialog aria-labelledby="messageTitle"><article class="message"></article></dialog>
+  <script>
+    "use strict";
+    const $ = selector => document.querySelector(selector);
+    const main = $("main"), dialog = $("dialog"), nav = $("nav");
+    const F=CONFIG.features;
+    const test=!!CONFIG.testKey && new URLSearchParams(location.search).get("test")===CONFIG.testKey;
+    const template=test && F.photoTool && F.photos ? "<!DOCTYPE html>\n"+document.documentElement.outerHTML : "";
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    const midnight = CONFIG.birthday.getTime(), reveal = midnight + 10000;
+    const storageKey = "sri-komal-" + midnight + "-v1";
+    const chapters = ["Rewind", "Us", "Open when…", "Birthday"];
+    const paths = {
+      lock: '<rect x="4.5" y="10" width="15" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/>',
+      eye: '<path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+      arrow: '<path d="M4 12h16m-6-6 6 6-6 6"/>',
+      check: '<path d="m5 12 5 5L20 6"/>',
+      gift: '<rect x="2" y="8" width="20" height="5" rx="1"/><path d="M4 13v8h16v-8M12 8v13M12 8C-3 8 7-5 12 8C27 8 17-5 12 8Z"/>'
+    };
+    const icon = key => `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24">${paths[key]}</svg>`;
+    const art = id => {
+      const viewBox=document.getElementById(id).getAttribute("viewBox");
+      const [,,w,h]=viewBox.split(" ");
+      return `<svg aria-hidden="true" viewBox="${viewBox}"><use href="#${id}" width="${w}" height="${h}"/></svg>`;
+    };
+    const bearButton=F.bearHug && CONFIG.hugLine;
+    const hero=`<${bearButton?'button aria-label="Hug the bear"':'div'} class="hero">${art("bear")}<i class="glint">✦</i><i class="glint">✦</i></${bearButton?'button':'div'}>`;
+    const love = `<svg class="scribble" aria-hidden="true" viewBox="0 0 60 56"><path d="M32 50C23 39-6 22 6 10Q17 0 29 23C33-2 55-4 55 13Q55 27 27 52" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.4"/></svg>`;
+    const escapeHTML = str => String(str).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+    const pad = n => String(n).padStart(2,"0");
+    const initial = {unlocked:0, completed:0, plan:null, scene:0, mail:[], out:false, scratched:[], tries:[0,0,0]};
+    let state = {...initial}, current = 0, screen = "", typingTimer, clockTimer, demoStart;
+    const stores = [];
+    if (!test) {
+      for (const key of ["localStorage","sessionStorage"]) {
+        try {
+          const store = window[key];
+          store.setItem(storageKey+"-probe","1");
+          store.removeItem(storageKey+"-probe");
+          stores.push(store);
+        } catch {}
+      }
+      for (const store of stores) {
+        try {
+          const data = JSON.parse(store.getItem(storageKey));
+          if (!data || !Number.isInteger(data.completed) || data.completed<0 || data.completed>3 ||
+              ![data.completed,data.completed+1].includes(data.unlocked) || data.unlocked>3) continue;
+          state = {...initial,...data};
+          for (const key of ["mail","scratched","tries"]) if (!Array.isArray(state[key])) state[key]=initial[key];
+          if (!Number.isInteger(state.plan) || !CONFIG.hearts[state.plan]) state.plan=null;
+          break;
+        } catch {}
+      }
+      save();
+    }
+    function save() {
+      if (test) return;
+      while (stores.length) {
+        try { stores[0].setItem(storageKey, JSON.stringify(state)); return; }
+        catch { stores.shift(); }
+      }
+      $(".storage").hidden=false;
+    }
+    const words = xs => Array.isArray(xs) ? xs.filter(x=>typeof x==="string" && x.trim()) : [];
+    const photos = F.photos && Array.isArray(CONFIG.photos) ? CONFIG.photos.filter(p=>
+      p && typeof p.src==="string" && /^data:image\/(jpeg|png|webp);base64,[\w+/]/i.test(p.src) &&
+      typeof p.caption==="string" && p.caption.trim()) : [];
+    const nextHint = i => CONFIG.showNextPasswordInPage
+      ? `<div class="password-stamp">Next password · <strong>${escapeHTML(CONFIG.passwords[i])}</strong></div>`
+      : '<p class="ask">Ask Sri for the next password</p>';
+    let toastTimer, tapCount=0, tapTime=0;
+    function toast(text) {
+      clearTimeout(toastTimer);
+      $(".toast").textContent=text;
+      toastTimer=setTimeout(()=>$(".toast").textContent="",3200);
+    }
+    if (F.bowSecret && CONFIG.bowLine) {
+      const bow=$(".date svg"), btn=document.createElement("button");
+      btn.setAttribute("aria-label","A secret in the bow");
+      bow.replaceWith(btn);
+      btn.append(bow);
+      btn.onclick=()=>toast(CONFIG.bowLine);
+    }
+    main.addEventListener("click",e=>{
+      if (!e.target.closest("button.hero")) return;
+      if (Date.now()-tapTime>2400) tapCount=0;
+      tapTime=Date.now();
+      if (++tapCount<5) return;
+      tapCount=0;
+      toast(CONFIG.hugLine);
+      if (reduced.matches) return;
+      const r=$(".hero").getBoundingClientRect();
+      for (let n=0;n<14;n++) {
+        const h=document.createElement("span");
+        h.className="kiss";
+        h.setAttribute("aria-hidden","true");
+        h.textContent="♥";
+        h.style.cssText=`left:${r.left+r.width*rand(.25,.75)}px;top:${r.top+r.height*.68}px;--dx:${rand(-90,90)}px;font-size:${rand(14,29)}px;animation-delay:${n*.024}s`;
+        document.body.append(h);
+        setTimeout(()=>h.remove(),2100);
+      }
+    });
+    document.body.classList.toggle("no-curtains",!F.curtains);
+    let passURL="", passVersion=0;
+    // Let WebKit finish fetching the previous local PNG before releasing it.
+    const releaseURL=url=>setTimeout(()=>URL.revokeObjectURL(url),4000);
+    function clearPass() {
+      passVersion++;
+      if (passURL) releaseURL(passURL);
+      passURL="";
+    }
+    function transition() {
+      if (!F.curtains || reduced.matches || !screen) return;
+      document.querySelector(".drape-in")?.remove();
+      const el=document.createElement("div");
+      el.className="drape-in";
+      el.setAttribute("aria-hidden","true");
+      el.innerHTML="<i></i><i></i>";
+      document.body.append(el);
+      setTimeout(()=>el.remove(),470);
+    }
+    function route(i,replace=false) {
+      if (test || !F.browserBack) return;
+      try {
+        if (replace || history.state?.chapter!==i)
+          history[replace ? "replaceState" : "pushState"]({chapter:i},"");
+      } catch {}
+    }
+    window.addEventListener("popstate",e=>{
+      if (test || !F.browserBack) return;
+      const i=e.state?.chapter;
+      if (Number.isInteger(i) && i>=0 && i<=state.completed) go(i,true);
+    });
+
+    // Screen locks only apply while this document is visible and counting.
+    let wake=null, requestingWake=false;
+    const onClock=()=>screen==="wait" || screen==="count";
+    async function updateWake() {
+      if (!F.wakeLock || !navigator.wakeLock?.request) return;
+      if (!onClock() || document.hidden) {
+        const old=wake;
+        wake=null;
+        try { await old?.release(); } catch {}
+        return;
+      }
+      if (wake || requestingWake) return;
+      requestingWake=true;
+      try {
+        const lock=await navigator.wakeLock.request("screen");
+        if (document.hidden || !onClock()) { await lock.release(); return; }
+        wake=lock;
+        lock.addEventListener("release",()=>{ if (wake===lock) wake=null; });
+      } catch {} finally { requestingWake=false; }
+    }
+    function buzz(ms) {
+      if (F.vibrate && !reduced.matches && !document.hidden) {
+        try { navigator.vibrate?.(ms); } catch {}
+      }
+    }
+    function remember(key, i) {
+      if (!state[key].includes(i)) { state[key].push(i); save(); }
+    }
+    function restartAnimation(el, name) {
+      el.classList.remove(name);
+      void el.offsetWidth;
+      el.classList.add(name);
+    }
+    function navigation() {
+      nav.innerHTML = chapters.map((title,i) => {
+        const done = i < state.completed;
+        const allowed = test || (screen !== "count" && i <= state.completed);
+        const label = i === 3 ? icon("gift") : done && i !== current ? icon("check") : i+1;
+        return `${i ? "<i></i>" : ""}<button title="${title}" aria-label="${title}" data-index="${i}"
+          ${i===current ? 'aria-current="step"' : ""} ${allowed ? "" : "disabled"} class="${done ? "done" : ""}">
+          <span>${label}</span></button>`;
+      }).join("");
+    }
+    nav.onclick = e => {
+      const btn = e.target.closest("button");
+      if (btn && !btn.disabled && (test || screen !== "count")) go(Number(btn.dataset.index));
+    };
+    function show(name, markup) {
+      clearTimeout(typingTimer);
+      if (!["wait","count","party"].includes(name)) transition();
+      clearPass();
+      stopMic();
+      tapCount=0;
+      if (screen==="party" && playing) { silence(); if (sound) play(); }
+      if (dialog.open) closeLetter();
+      if (screen === "party" && name !== "party") {
+        clearInterval(fireworks);
+        particles = [];
+        document.body.classList.remove("out");
+      }
+      screen = name;
+      updateWake();
+      document.body.classList.toggle("party",name==="party");
+      document.body.classList.toggle("reading",["rewind","us","mail"].includes(name));
+      navigation();
+      main.innerHTML = `<section class="${name}">${markup}</section>`;
+      restartAnimation(main,"enter");
+      window.scrollTo(0,0);
+      main.focus({preventScroll:true});
+    }
+    function go(i,fromHistory=false) {
+      if (!Number.isInteger(i) || i<0 || i>3 || (!test && i>state.completed)) return;
+      if (!fromHistory) route(i);
+      if (test) clearTimeout(clockTimer);
+      current = i;
+      demoStart = undefined;
+      if (i === 3) {
+        if (test || Date.now() >= reveal) celebrate();
+        else { tick(); }
+      } else if (!test && i >= state.unlocked) gate(i);
+      else [rewind, us, mail][i]();
+    }
+    function gate(i) {
+      const copy = [
+        ["For Komal","One celebration is never enough.","Your parents got the 11th. We’re all celebrating you on the 13th!"],
+        ["Us","One birthday girl, one whole gang.",CONFIG.showNextPasswordInPage ? escapeHTML(CONFIG.secondClue) : "Ask Sri for the next password"],
+        ["Open when…","I wrote you four little letters.",CONFIG.showNextPasswordInPage ? "Who signed your group pass? 🎀" : "Ask Sri for the next password"]
+      ][i];
+      show("gate", `${hero}
+        <h1>${copy[0]} ${i===0 ? love : ""}</h1>
+        <p class="lead">${copy[1]}</p><p class="sub">${copy[2]}</p>
+        <form autocomplete="off">
+          <div class="field">${icon("lock")}
+            <input aria-label="Password ${i+1}" placeholder="Enter password ${i+1}" type="password"
+              autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="go">
+            <button type="button" aria-label="Show password" aria-pressed="false">${icon("eye")}</button>
+          </div>
+          <button class="primary">${["Unlock Rewind","Unlock Us","Unlock my letters"][i]} ${icon("arrow")}</button>
+          <button class="clue" type="button">Need a tiny hint? ♡</button>
+          <p class="hint" role="status"></p>
+        </form>`);
+      const input = $("input"), eye = $(".field button");
+      eye.onclick = () => {
+        const visible = input.type === "password";
+        input.type = visible ? "text" : "password";
+        eye.setAttribute("aria-pressed",visible);
+        eye.setAttribute("aria-label", visible ? "Hide password" : "Show password");
+        eye.innerHTML = icon("eye");
+        if (visible) eye.querySelector("svg").insertAdjacentHTML("beforeend",'<path d="M3 3l18 18"/>');
+      };
+      function revealClue() {
+        const limit=Number(CONFIG.whisperAfterTries);
+        const whisper=limit>0 && state.tries[i]>=limit;
+        $(".hint").textContent=whisper ? "A little whisper from your teddy… try “"+CONFIG.passwords[i]+"”. ♡" : CONFIG.hints[i];
+        $(".clue").hidden=true;
+      }
+      $(".clue").onclick=revealClue;
+      const normalize=value=>String(value).toLowerCase().replace(/\s+/g,"");
+      const accepted=[CONFIG.passwords[i],...(F.aliases?words(CONFIG.aliases?.[i]):[])].map(normalize);
+      const form=$("form");
+      form.onsubmit=e=>{
+        e.preventDefault();
+        if (!form.isConnected || screen!=="gate") return;
+        const entered=normalize(input.value);
+        if (!entered || !accepted.includes(entered)) {
+          if (entered) {
+            state.tries[i]=(Number(state.tries[i])||0)+1;
+            save();
+          }
+          restartAnimation($(".field"),"shake");
+          revealClue();
+          input.focus();
+          input.select();
+          return;
+        }
+        state.tries[i]=0;
+        state.unlocked = Math.max(state.unlocked,i+1);
+        save();
+        burst(innerWidth/2,innerHeight*.55,28);
+        go(i);
+      };
+    }
+    function title(i, text) {
+      return `<div class="kicker">Chapter ${pad(i+1)} of 03</div><h1>${chapters[i]}</h1><p class="intro">${text}</p>`;
+    }
+    function next(label) {
+      main.querySelector("section").insertAdjacentHTML("beforeend",`<button class="primary next">${label} ${icon("arrow")}</button>`);
+      const button=$(".next"),step=current;
+      button.onclick = () => {
+        if (!button.isConnected || current!==step) return;
+        if (!test) {
+          if (state.unlocked<=step || state.completed<step) return;
+          state.completed = Math.max(state.completed,current+1);
+          save();
+        }
+        go(current+1);
+      };
+    }
+    // A miniature stage with three illustrated scenes.
+    function stage(i) {
+      const scenes = [
+        `<g class="scenery">
+           <use href="#head" transform="translate(167 151) rotate(-9) scale(.67)"/>
+           <use href="#head" transform="translate(359 151) rotate(10) scale(.67)"/>
+           <use href="#head" transform="translate(265 116) scale(.59)"/>
+           <use href="#bow" transform="translate(282 73) rotate(18) scale(.52)"/>
+           <use href="#cake" x="188" y="151" width="153" height="116"/>
+         </g>`,
+        `<g class="scenery">
+           <path fill="#ffe291" d="M182 59a38 38 0 1 0 44 52q-54 10-44-52"/>
+           <use href="#star" transform="translate(235 76) scale(.38)"/>
+           <use href="#star" transform="translate(378 150) scale(.45)"/>
+           <use href="#bear" x="145" y="78" width="282" height="178"/>
+           <g stroke="#99516a" stroke-width="3">
+             <rect x="133" y="197" width="65" height="51" rx="6" fill="#ffcb76"/>
+             <rect x="128" y="188" width="75" height="17" rx="5" fill="#ffe197"/>
+             <path d="M160 188H171V248H160Z" fill="#fc8fa5"/>
+           </g>
+           <use href="#bow" transform="translate(141 171) scale(.81)"/>
+         </g>`,
+        `<g class="scenery">
+           <use href="#friends" x="115" y="54" width="290" height="205"/>
+           <path d="M139 211Q260 234 381 211L371 232 381 252Q260 274 139 252L149 233Z" fill="#ffe2a0" stroke="#ba7767" stroke-width="3"/>
+           <text x="260" y="250" text-anchor="middle" fill="#92385b" font-size="26" font-weight="900" letter-spacing="4">${CONFIG.showNextPasswordInPage ? escapeHTML(CONFIG.passwords[1].toUpperCase()) : "ONE MORE!"}</text>
+         </g>`
+      ];
+      const colour = ["#ffe8c9","#9584c9","#ffcad6"][i];
+      return `<svg viewBox="0 0 520 288" aria-hidden="true">
+        <defs>
+          <g id="drape" stroke="#ae476b" stroke-width="3" stroke-linejoin="round">
+            <path d="M-8 -8H149Q146 119 63 173Q120 220 107 272Q88 281 64 264Q48 283 22 268Q9 281-8 277Z" fill="#fa8da5"/>
+            <path d="M64 171Q110 119 112 23Q83 129 52 159M44 171Q71 105 56 31Q52 101 30 163M56 182Q88 224 87 268Q72 218 47 183M33 184Q51 229 35 269" fill="#df6288" stroke="none"/>
+            <path d="M27 159L72 171L69 185L24 175Z" fill="#ffe189"/>
+            <use href="#star" transform="translate(66 178) scale(.68)"/>
+          </g>
+        </defs>
+        <rect width="520" height="288" fill="${colour}"/>
+        <path d="M0 215Q240 175 520 210V288H0Z" fill="#fff3dd"/>
+        <g fill="#fff9ee" font-size="19">
+          <text x="121" y="117">✦</text><text x="323" y="83">✦</text>
+          <text x="195" y="94">✦</text><text x="362" y="127">✦</text>
+        </g>
+        ${scenes[i]}
+        <g class="curtain"><use href="#drape"/></g>
+        <g class="curtain r"><use href="#drape" transform="translate(520) scale(-1 1)"/></g>
+        <path d="M0-4V45Q67 91 136 30Q192 86 260 30Q330 86 384 30Q458 91 520 45V-4Z" fill="#e46787" stroke="#ac4767" stroke-width="3"/>
+        <path d="M50 7Q260 96 470 7" fill="none" stroke="#a24c68" stroke-width="2"/>
+        ${Array.from({length:13},(_,n)=>`<circle cx="${74+31*n}" cy="${52-34*((n-6)/6)**2}" r="6" fill="#fff2a4" stroke="#cb8148" stroke-width="1.3"/>`).join("")}
+        <use href="#bow" transform="translate(232 5) scale(.92)"/>
+        <rect x="0" y="269" width="520" height="19" fill="#f39f99" stroke="#ae476b" stroke-width="3"/>
+        <path d="M0 276H520" stroke="#ffdc9e" stroke-width="5"/>
+      </svg>`;
+    }
+    function rewind() {
+      const frames = CONFIG.scenes.map(([date,heading,text],i)=>({date:date.replace("December","Dec"),heading,text,i}));
+      if (photos.length) frames.splice(2,0,{date:"Photos",heading:"Little moments",text:"Tap a photo to turn it over. ♡",gallery:true});
+      const dates=frames.map(f=>`<button>${escapeHTML(f.date)}</button>`).join("");
+      show("rewind",title(0,"A tiny play in three days, starring Komal Thakur.")+
+        `<div class="showcase"></div>
+         <div class="theatre-dates" role="group" aria-label="Choose a scene">${dates}</div>
+         <div class="scene-copy" aria-live="polite"></div>
+         <div class="album" hidden></div>`);
+      next("On to Us");
+      const forward=$(".next"), finish=forward.onclick, album=$(".album");
+      const tabs=[...document.querySelectorAll(".theatre-dates button")];
+      function gallery() {
+        if (album.childElementCount) return;
+        photos.forEach((photo,k)=>{
+          const btn=document.createElement("button");
+          btn.className="polaroid"+(photos.length===1?" solo":"");
+          btn.setAttribute("aria-pressed","false");
+          btn.setAttribute("aria-label","Flip photo "+(k+1));
+          btn.innerHTML=`<span><img alt=""><b>${pad(k+1)} ♡</b></span><span class="back">${escapeHTML(photo.caption)}</span>`;
+          const img=btn.querySelector("img");
+          img.decoding="async";
+          img.onerror=()=>{
+            btn.remove();
+            if (!album.children.length && album.isConnected) {
+              const j=frames.findIndex(f=>f.gallery);
+              tabs[j].hidden=true;
+              if (state.scene===j) scene(j+1);
+            }
+          };
+          btn.onclick=()=>{
+            const open=btn.getAttribute("aria-pressed")!=="true";
+            btn.setAttribute("aria-pressed",open);
+            btn.setAttribute("aria-label",open ? photo.caption : "Flip photo "+(k+1));
+          };
+          album.append(btn);
+          img.src=photo.src;
+        });
+      }
+      function scene(i) {
+        if (tabs[i].hidden) { scene(i+1); return; }
+        state.scene=i;
+        save();
+        const f=frames[i];
+        tabs.forEach((t,n)=>{
+          t.removeAttribute("aria-current");
+          if (n===i) t.setAttribute("aria-current","true");
+        });
+        $(".showcase").hidden=!!f.gallery;
+        album.hidden=!f.gallery;
+        if (f.gallery) gallery();
+        else $(".showcase").innerHTML=stage(f.i);
+        const last=i===tabs.length-1;
+        $(".scene-copy").innerHTML=`<h2>${escapeHTML(f.heading)}</h2><p>${escapeHTML(f.text)}</p>${last?nextHint(1):""}`;
+        const upcoming=last ? "" : frames[tabs[i+1].hidden ? i+2 : i+1];
+        forward.innerHTML=(last ? "On to Us" : upcoming.gallery ? "See our photos" : "Turn to "+CONFIG.scenes[upcoming.i][0])+" "+icon("arrow");
+        forward.onclick=last ? finish : ()=>scene(i+1);
+      }
+      tabs.forEach((tab,i)=>tab.onclick=()=>scene(i));
+      scene(Number.isInteger(state.scene) && frames[state.scene] ? state.scene : 0);
+    }
+
+    // The three invitations each have a little hand-drawn symbol.
+    function motif(i) {
+      const paths = [
+        `<path d="M-21 17H21M11-6H19C31-6 26 10 13 9" fill="none"/>
+         <path d="M-20-6H16Q17 16-2 16Q-20 15-20-6Z" fill="#fff7ef"/>
+         <path d="M-9-12Q-16-17-10-22M2-12Q-4-17 2-22" fill="none"/>
+         <use href="#heart" color="#e85677" transform="translate(-2 4) scale(.24)" stroke="none"/>`,
+        `<rect x="-21" y="-8" width="42" height="28" rx="4" fill="#fff8ea"/>
+         <path d="M-21-8L-23-17 17-25 20-16Z" fill="#895a93"/>
+         <path d="M-15-18l6 7M-4-20l6 6M8-22l6 6" stroke="#fff2e4" stroke-width="4"/>
+         <path d="M-5-2L7 6-5 13Z" fill="#cf6787"/>`,
+        `<path d="M-23 7H23M-14 14H14M-6 21H6M0-22V-17M-21-8L-16-5M21-8L16-5M-13-17L-10-13M13-17L10-13" fill="none"/>
+         <path d="M-13 6A13 13 0 0 1 13 6Z" fill="#ff8f71"/>`
+      ];
+      return `<g transform="translate(55 47)" stroke="#783e53" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">${paths[i]}</g>`;
+    }
+    function us() {
+      const colours = ["#ffabc2","#d6bcfb","#ffdc8f"];
+      const hearts = CONFIG.hearts.map(([name],i) => `
+        <button class="heart" aria-pressed="false">
+          <svg viewBox="0 0 110 100" aria-hidden="true">
+            <path d="M55 93C37 81-9 46 8 19Q29-7 55 22Q83-7 102 20C117 49 74 80 55 93Z"
+              fill="${colours[i]}" stroke="white" stroke-width="4"/>
+            <path d="M17 33Q19 20 31 20" stroke="#fff9" stroke-width="5" stroke-linecap="round" fill="none"/>
+            ${motif(i)}
+          </svg><span>${escapeHTML(name)}</span>
+        </button>`).join("");
+      show("us", title(1,"Komal, imagine the group chat has finally agreed on a day. A miracle, I know. There’s just one thing left to decide…") +
+        `<div class="hearts">${hearts}</div>
+        <div class="note" aria-live="polite"><h3>Pick a heart, Komal</h3><p>Where are we all going? Pick a plan and I’ll make you a pass for the whole group. ♡</p></div>
+        <div class="ticket" hidden></div>`);
+      next("Take me to my letters");
+      const buttons = [...document.querySelectorAll(".heart")];
+      $(".next").hidden = true;
+      function choose(i,animate) {
+        state.plan = i;
+        save();
+        buttons.forEach((b,n) => b.setAttribute("aria-pressed",n===i));
+        const [name,text] = CONFIG.hearts[i];
+        $(".note").innerHTML = `<h3>${escapeHTML(name)}</h3><p>${escapeHTML(text)}</p>`;
+        $(".next").hidden = false;
+        makeTicket($(".ticket"),i,false);
+        if (animate) {
+          const r = buttons[i].getBoundingClientRect();
+          burst(r.x+r.width/2,r.y+r.height/2,18);
+        }
+      }
+      buttons.forEach((button,i) => button.onclick = () => choose(i,true));
+      if (Number.isInteger(state.plan)) choose(state.plan,false);
+    }
+
+    // Draw a keepsake locally so saving it never sends Komal's choice anywhere.
+    async function makeTicket(box,i,finale) {
+      clearPass();
+      const version=passVersion;
+      const [name,,tagline] = CONFIG.hearts[i];
+      const accent = ["#ffbecd","#d6c2ff","#ffdb8e"][i];
+      const c = document.createElement("canvas");
+      c.width = 1200;
+      c.height = 564;
+      const pen = c.getContext("2d");
+      const ink = "#612e47";
+      function circle(x,y,r,fill) {
+        pen.beginPath();
+        pen.arc(x,y,r,0,Math.PI*2);
+        pen.fillStyle = fill;
+        pen.fill();
+      }
+      function label(text,x,y,size,color=ink,hand=false,width=845) {
+        pen.font = "700 "+size+"px "+(hand ? '"Caveat","Segoe Print",cursive' : '"Nunito",sans-serif');
+        pen.fillStyle = color;
+        pen.textAlign = "center";
+        pen.fillText(text,x,y,width);
+      }
+      function bear(x,y,angle,fur) {
+        pen.save();
+        pen.translate(x,y);
+        pen.scale(.61,.61);
+        pen.rotate(angle);
+        for(const k of [-1,1]) {
+          circle(k*64,-58,33,ink);
+          circle(k*64,-58,27,fur);
+          circle(k*64,-58,16,"#ef997c");
+        }
+        for(const [r,color] of [[94,ink],[88,fur]]) {
+          pen.beginPath();
+          pen.ellipse(0,0,r,r-15,0,0,Math.PI*2);
+          pen.fillStyle=color;
+          pen.fill();
+        }
+        for(const k of [-1,1]) {
+          circle(k*39,-2,9,ink);
+          circle(k*39-2,-5,3,"#fff");
+          circle(k*57,17,12,"#f7958c");
+        }
+        circle(0,22,28,"#fff5e0");
+        circle(0,15,8,ink);
+        pen.strokeStyle=ink;
+        pen.lineWidth=4;
+        pen.beginPath();
+        pen.arc(0,23,10,.1,Math.PI-.1);
+        pen.stroke();
+        pen.restore();
+      }
+      function draw() {
+        if (!box.isConnected || box.dataset.plan !== String(i)) return;
+        pen.clearRect(0,0,1200,564);
+        pen.save();
+        pen.beginPath();
+        if (pen.roundRect) pen.roundRect(0,0,1200,564,42);
+        else pen.rect(0,0,1200,564);
+        pen.clip();
+        pen.fillStyle="#fffbef";
+        pen.fillRect(0,0,1200,564);
+        pen.fillStyle=accent;
+        pen.fillRect(0,0,1200,94);
+        pen.fillRect(910,0,290,564);
+        pen.fillStyle="#fff4";
+        for (let y=10;y<564;y+=30) for (let x=920;x<1200;x+=30) circle(x,y,3,"#fff7");
+        label("K O M A L   &   F R I E N D S",455,63,43);
+        label("13 DEC 2026",1055,60,32);
+        label("Group pass",455,170,61,"#af4b6c",true);
+        label(name,455,283,100,ink,true);
+        label(tagline,455,359,41);
+        pen.strokeStyle="#da95a2";
+        pen.lineWidth=3;
+        pen.beginPath();
+        pen.moveTo(78,409); pen.lineTo(838,409); pen.stroke();
+        label("With love from Sri   •   No expiry",455,494,40);
+        bear(995,179,-.14,"#ffcd97");
+        bear(1112,179,.18,"#fff0d8");
+        bear(991,362,-.13,"#f8c4a2");
+        bear(1114,360,.14,"#ffdbac");
+        bear(1054,271,.01,"#fff0d8");
+        label("♥",955,283,52,"#b83462",false,58);
+        label("♥",1154,282,52,"#b83462",false,58);
+        label("K T   1 3 1 2",1055,500,30);
+        pen.strokeStyle="#ad6383";
+        pen.lineWidth=4;
+        pen.setLineDash([12,12]);
+        pen.beginPath();
+        pen.moveTo(910,0); pen.lineTo(910,564); pen.stroke();
+        pen.restore();
+        pen.save();
+        pen.globalCompositeOperation="destination-out";
+        circle(910,0,31,"black"); circle(910,564,31,"black");
+        for (let y=52;y<=512;y+=46) {
+          circle(0,y,10,"black"); circle(1200,y,10,"black");
+        }
+        pen.restore();
+      }
+      const valid=()=>box.isConnected && version===passVersion;
+      box.hidden=false;
+      box.dataset.plan=i;
+      box.innerHTML=`${finale ? "<h2>One more thing, Komal…</h2>" : ""}
+        <div class="pass-file" hidden>
+          <img width="1200" height="564" style="height:auto" alt="Group pass for Komal and all her friends, from Sri. ${escapeHTML(name)}. ${escapeHTML(tagline)} No expiry.">
+          <a download="Komal-and-Friends.png">Save our group pass ↓</a>
+          <button class="share" hidden>Share pass</button>
+          <small>On a phone, press and hold the image to save.</small>
+        </div>
+        <small>${finale ? "Drop this in the group chat when you’ve picked a day. ♡" : "Changed your mind? Pick another heart."}</small>
+        ${finale ? "" : nextHint(2)}`;
+      if (!pen || !c.toBlob || !URL.createObjectURL) return;
+      let serial=0;
+      function paint() {
+        if (!valid()) return;
+        draw();
+        const seq=++serial;
+        c.toBlob(blob=>{
+          if (!blob || !valid() || seq!==serial) return;
+          const old=passURL;
+          passURL=URL.createObjectURL(blob);
+          const img=box.querySelector("img");
+          img.src=passURL;
+          box.querySelector("a").href=passURL;
+          box.querySelector(".pass-file").hidden=false;
+          if (old) releaseURL(old);
+          const share=box.querySelector(".share");
+          if (!F.sharePass || !navigator.share || !navigator.canShare || !window.File) return;
+          try {
+            const file=new File([blob],"Komal-and-Friends.png",{type:"image/png"});
+            const data={files:[file]};
+            if (!navigator.canShare(data)) return;
+            share.hidden=false;
+            share.onclick=async ()=>{
+              share.disabled=true;
+              try { await navigator.share(data); }
+              catch(e) { if (e.name!=="AbortError") toast("Press and hold your pass to save it. ♡"); }
+              finally { share.disabled=false; }
+            };
+          } catch {}
+        },"image/png");
+      }
+      if (document.fonts?.load) {
+        const fonts=Promise.allSettled([
+          document.fonts.load('700 100px "Caveat"'),
+          document.fonts.load('700 43px "Nunito"')
+        ]);
+        // A slow or offline font server must not hold the pass hostage.
+        await Promise.race([fonts,new Promise(resolve=>setTimeout(resolve,1600))]);
+        paint();
+        await fonts;
+        await document.fonts.ready;
+        if (valid()) paint();
+      } else paint();
+    }
+    function mail() {
+      const colours = ["#ffb2c6","#cebbff","#ffcf9c","#f7db87"];
+      const envelopes = CONFIG.letters.map(([label],i) => `
+        <button class="envelope" aria-label="Open when ${escapeHTML(label)}">
+          <svg viewBox="0 0 200 135" aria-hidden="true">
+            <g stroke="#935b70" stroke-width="2.6" stroke-linejoin="round" fill="${colours[i%4]}">
+              <rect x="8" y="12" width="184" height="115" rx="12"/>
+              <path d="M12 121L100 59 188 121" fill="#fffcf345"/>
+              <path d="M10 17L94 82Q100 86 106 82L190 17Q187 12 181 12H20Q13 12 10 17Z" fill="#fffcf362"/>
+              <use href="#heart" transform="translate(100 78) scale(1.06)" color="#ec6185" stroke="#a64467"/>
+            </g>
+            <path class="read" d="M92 77l6 6 11-12" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" opacity="${state.mail.includes(i)?1:0}"/>
+          </svg>
+          <span>${escapeHTML(label)}</span>
+        </button>`).join("");
+      show("mail",title(2,"Read one now or save them for a day you need me. You can come back to these anytime. 💌")+
+        `<div class="envelopes">${envelopes}</div>`);
+      document.querySelectorAll(".envelope").forEach((el,i) => el.onclick = () => {
+        remember("mail",i);
+        el.querySelector(".read").setAttribute("opacity",1);
+        const [label,text] = CONFIG.letters[i];
+        $(".message").innerHTML = `<div class="kicker">For Komal</div><h2 id="messageTitle">Open when ${escapeHTML(label)}</h2>
+          <p>${escapeHTML(text)}</p><p class="script" style="margin-top:18px">Love, Sri ♡</p>
+          <button class="small" autofocus>Fold it back up</button>`;
+        $(".message button").onclick = () => closeLetter();
+        if (!dialog.open) {
+          if (dialog.showModal) dialog.showModal();
+          else dialog.setAttribute("open","");
+        }
+      });
+      next("One last surprise");
+    }
+    function closeLetter() {
+      if (dialog.close) dialog.close(); else dialog.removeAttribute("open");
+    }
+    dialog.onclick = e => { if (e.target === dialog) closeLetter(); };
+
+    // Recalculate from the wall clock after every tick and every phone wake-up.
+    // This prevents drift and skips missed seconds if the browser was asleep.
+    function tick() {
+      clearTimeout(clockTimer);
+      if (test && demoStart === undefined) return;
+      if (!test && state.completed < 3) return;
+      const start = test ? demoStart : midnight;
+      const now = Date.now();
+      const remaining = start - now;
+      if (current !== 3 && remaining > 0) {
+        clockTimer = setTimeout(tick, Math.min(remaining,60000));
+        return;
+      }
+      if (remaining <= -10000) {
+        if (screen !== "party") {
+          if (screen==="count" || (remaining>-11000 && screen==="wait")) buzz(520);
+          current=3;
+          route(3,true);
+          celebrate();
+        }
+        return;
+      }
+      current = 3;
+      if (remaining > 0) {
+        if (screen !== "wait") {
+          show("wait", `${hero}<div class="kicker">13 December 2026 · IST</div>
+            <h1>Waiting for midnight</h1>
+            <p class="intro">The bear’s keeping watch. Come back at midnight, Komal, or stay and count with me.</p>
+            <div role="timer" class="clock"></div><p>12:00 AM in India ♡</p>`);
+        }
+        const s = Math.ceil(remaining/1000);
+        const parts = [[Math.floor(s/86400),"Days"],[Math.floor(s/3600)%24,"Hours"],[Math.floor(s/60)%60,"Minutes"],[s%60,"Seconds"]];
+        $(".clock").innerHTML = parts.filter(([v,label])=>v || label!=="Days")
+          .map(([v,label])=>`<div><b>${pad(v)}</b>${label}</div>`).join("");
+      } else {
+        if (screen !== "count") {
+          show("count",'<div class="kicker">It’s your day, Komal</div><div id="beat" role="timer"></div><p class="lead">Make a wish… <span class="bounce">♥</span></p>');
+        }
+        const beat = $("#beat"), value = Math.ceil((remaining+10000)/1000);
+        if (beat.textContent !== String(value)) {
+          beat.textContent = value;
+          buzz(55);
+          restartAnimation(beat,"pulse");
+          burst(innerWidth/2,innerHeight/2,32,true);
+        }
+      }
+      const toNext = ((remaining%1000)+1000)%1000 || 1000;
+      clockTimer = setTimeout(tick,Math.max(1,toNext-(Date.now()-now)));
+    }
+    function onReturn() {
+      if (clockTimer || onClock()) tick();
+      updateWake();
+      if (sound && !song && !playing) play();
+    }
+    function onLeave() {
+      stopMic();
+      silence();
+      audio?.suspend().catch(()=>{});
+      const lock=wake;
+      wake=null;
+      if (lock) { try { Promise.resolve(lock.release()).catch(()=>{}); } catch {} }
+    }
+    document.addEventListener("visibilitychange",()=>document.hidden ? onLeave() : onReturn());
+    window.addEventListener("pageshow",onReturn);
+    window.addEventListener("pagehide",onLeave);
+
+    function wishJar() {
+      const notes=words(CONFIG.jarNotes);
+      if (!F.jar || !notes.length) return;
+      const box=$(".jarbox");
+      box.hidden=false;
+      box.innerHTML=`<h2>A jar of tiny wishes</h2><p>Tap the jar whenever you need one.</p>
+        <button class="jar" aria-label="Pull a wish">
+          <svg viewBox="0 0 140 155" aria-hidden="true">
+            <path d="M31 27H109V45Q130 53 128 72V130Q128 148 106 148H34Q12 148 12 130V72Q10 51 31 45Z" fill="#f5e6ff" stroke="#955878" stroke-width="3"/>
+            <rect x="24" y="13" width="92" height="22" rx="7" fill="#ffadbe" stroke="#955878" stroke-width="3"/>
+            <path d="M33 40H107" stroke="#d15f87" stroke-width="6"/>
+            <use href="#bow" transform="translate(48 26) scale(.75)"/>
+            ${["#ffd783","#ffa6b6","#c9aeef","#fff8dd","#ffbf97","#f7adc6"].map((color,i)=>
+              `<g transform="translate(${41+i%3*29} ${89+Math.floor(i/3)*31}) rotate(${i%2 ? 21:-23})">
+                <rect x="-17" y="-12" width="34" height="25" rx="4" fill="${color}" stroke="#a46b78" stroke-width="2"/>
+                <use href="#heart" color="#b14169" transform="scale(.34)"/></g>`).join("")}
+            <path d="M24 94V69Q24 61 33 57" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+          </svg>
+        </button><p class="slip" role="status" hidden></p>`;
+      let bag=[],last="";
+      box.querySelector(".jar").onclick=e=>{
+        if (!bag.length) bag=notes.slice();
+        let i=Math.floor(Math.random()*bag.length);
+        if (bag[i]===last && bag.length>1) i=(i+1)%bag.length;
+        last=bag.splice(i,1)[0];
+        const slip=box.querySelector(".slip");
+        slip.hidden=false;
+        slip.textContent=last;
+        restartAnimation(slip,"enter");
+        const r=e.currentTarget.getBoundingClientRect();
+        burst(r.x+r.width/2,r.top+15,14);
+      };
+    }
+
+    // A fixed resolution keeps the erased part intact through rotations.
+    function vouchers() {
+      const items=Array.isArray(CONFIG.vouchers) ? CONFIG.vouchers.filter(x=>Array.isArray(x) && words(x).length>=2) : [];
+      if (!F.vouchers || !items.length || !window.PointerEvent || !window.CanvasRenderingContext2D) return;
+      const box=$(".coupons");
+      box.hidden=false;
+      box.innerHTML="<h2>Little treats from Sri</h2><p>Rub the cards to reveal your treats. You can also tap twice or use Enter.</p>";
+      items.forEach(([title,text],i)=>{
+        const b=document.createElement("button");
+        b.className="voucher";
+        b.innerHTML=`<span class="under"><strong>${escapeHTML(title)}</strong>${escapeHTML(text)}</span><canvas width="600" height="175" aria-hidden="true"></canvas>`;
+        b.setAttribute("aria-label","Reveal voucher "+(i+1));
+        box.append(b);
+        const c=b.querySelector("canvas"),p=c.getContext("2d");
+        function revealCard(animate) {
+          if (b.disabled) return;
+          b.disabled=true;
+          b.removeAttribute("aria-label");
+          b.classList.add("found");
+          b.querySelector(".under").removeAttribute("aria-hidden");
+          c.remove();
+          if (animate) {
+            remember("scratched",i);
+            const r=b.getBoundingClientRect();
+            burst(r.left+r.width/2,r.top+r.height/2,18);
+          }
+        }
+        if (state.scratched.includes(i)) { revealCard(false); return; }
+        if (!p) { b.remove(); return; }
+        const grad=p.createLinearGradient(0,0,600,175);
+        grad.addColorStop(0,["#fac1d2","#e2cbff","#ffcdac"][i%3]);
+        grad.addColorStop(1,"#fff2d5");
+        p.fillStyle=grad;
+        p.fillRect(0,0,c.width,c.height);
+        p.fillStyle="#fff9";
+        for (let y=10;y<175;y+=22) for (let x=10;x<600;x+=22) p.fillRect(x,y,4,4);
+        p.fillStyle="#813558";
+        p.font="bold 34px Nunito, sans-serif";
+        p.textAlign="center";
+        p.fillText("✦   Scratch me   "+pad(i+1)+"   ✦",300,99);
+        p.globalCompositeOperation="destination-out";
+        p.lineCap="round";
+        p.lineWidth=66;
+        const under=b.querySelector(".under");
+        under.setAttribute("aria-hidden","true");
+        under.style.visibility="visible";
+        let active=null,previous,firstTap=-Infinity;
+        const touched=new Set();
+        function erase(e) {
+          if (active!==e.pointerId || b.disabled) return;
+          const r=c.getBoundingClientRect();
+          if (!r.width || !r.height) return;
+          const x=(e.clientX-r.left)*600/r.width,y=(e.clientY-r.top)*175/r.height;
+          const [a,d]=previous || [x,y];
+          p.beginPath();
+          p.moveTo(a,d); p.lineTo(x+.1,y); p.stroke();
+          const steps=Math.max(1,Math.ceil(Math.hypot(a-x,d-y)/16));
+          for (let j=0;j<=steps;j++) {
+            const u=a+(x-a)*j/steps,v=d+(y-d)*j/steps;
+            for (let col=Math.max(0,Math.floor((u-34)/25));col<24 && col*25<u+34;col++) {
+              for (let row=Math.max(0,Math.floor((v-34)/25));row<7 && row*25<v+34;row++) {
+                if ((col*25+12-u)**2+(row*25+12-v)**2<33**2) touched.add(row*24+col);
+              }
+            }
+          }
+          previous=[x,y];
+          if (touched.size>=60) revealCard(true);
+        }
+        c.onpointerdown=e=>{
+          if (active!==null) return;
+          active=e.pointerId; previous=null;
+          try { c.setPointerCapture(active); } catch {}
+          erase(e);
+        };
+        c.onpointermove=erase;
+        c.onpointercancel=c.onlostpointercapture=c.onpointerup=e=>{ if (e.pointerId===active) active=null; };
+        b.onclick=e=>{
+          if (e.detail===0 || performance.now()-firstTap<550) revealCard(true);
+          firstTap=performance.now();
+        };
+      });
+    }
+
+    function replyCard() {
+      if (!F.reply) return;
+      const box=$(".reply"), emojis=words(CONFIG.reactions);
+      const number=String(CONFIG.replyPhone||"").replace(/[\s()+-]/g,"");
+      const wa=/^[1-9]\d{6,14}$/.test(number);
+      const share=!wa && typeof navigator.share==="function";
+      box.hidden=false;
+      box.innerHTML=`<h2>Over to you, Komal</h2>
+        <label for="reply">A little reply for Sri?</label>
+        <div class="reactions">${emojis.map(x=>`<button aria-pressed="false">${escapeHTML(x)}</button>`).join("")}</div>
+        <textarea id="reply" maxlength="320" rows="3" placeholder="Sri, sun na…"></textarea>
+        <div class="actions">${wa ? '<a target="_blank" rel="noopener noreferrer">Open WhatsApp</a>' :
+          share ? '<button class="send">Share reply</button>' : ''}<button class="copy">Copy reply</button></div>
+        <small>Nothing is sent automatically. You choose what to send.</small>
+        <div class="status" role="status"></div>`;
+      const text=box.querySelector("textarea"), status=box.querySelector(".status");
+      const link=box.querySelector("a"),send=box.querySelector(".send"),copy=box.querySelector(".copy");
+      let reaction="";
+      const message=()=>[reaction,text.value.trim()].filter(Boolean).join(" ");
+      function update() {
+        box.querySelector(".manual")?.remove();
+        const msg=message();
+        status.textContent="";
+        copy.disabled=!msg;
+        if (send) send.disabled=!msg;
+        if (link) {
+          link.setAttribute("aria-disabled",String(!msg));
+          if (msg) link.href="https://wa.me/"+number+"?text="+encodeURIComponent(msg);
+          else link.removeAttribute("href");
+        }
+      }
+      box.querySelectorAll(".reactions button").forEach(b=>b.onclick=()=>{
+        reaction=reaction===b.textContent ? "" : b.textContent;
+        box.querySelectorAll(".reactions button").forEach(x=>x.setAttribute("aria-pressed",x.textContent===reaction));
+        update();
+      });
+      text.oninput=update;
+      update();
+      if (send) send.onclick=async ()=>{
+        try { await navigator.share({text:message()}); }
+        catch(e) { if (e.name!=="AbortError") status.textContent="You can copy your reply below."; }
+      };
+      copy.onclick=async ()=>{
+        const msg=message();
+        try { await navigator.clipboard.writeText(msg); status.textContent="Copied! Paste it in your chat with Sri."; }
+        catch {
+          let field=box.querySelector(".manual");
+          if (!field) {
+            field=document.createElement("textarea");
+            field.className="manual"; field.readOnly=true;
+            field.setAttribute("aria-label","Select and copy this reply");
+            box.append(field);
+          }
+          field.value=msg;
+          field.focus(); field.select(); field.setSelectionRange(0,msg.length);
+          status.textContent="Press and hold the selected message to copy it.";
+        }
+      };
+    }
+
+    function typeWish() {
+      const letter = $(".wish"), skip = $(".skip");
+      const lines = words(CONFIG.wish);
+      if (!lines.length) { $(".paper").hidden=true; return; }
+      let row = 0, pos = 0, paragraph, chars;
+      function finish() {
+        clearTimeout(typingTimer);
+        letter.innerHTML = lines.map(line=>`<p>${escapeHTML(line)}</p>`).join("");
+        skip.hidden = true;
+        $(".signature").hidden = false;
+      }
+      // Reserve each line's space so an in-progress letter never moves the scratch cards.
+      letter.innerHTML=lines.map(line=>`<p class="line"><span class="spacer" aria-hidden="true">${escapeHTML(line)}</span><span></span></p>`).join("");
+      function type() {
+        if (!pos) {
+          paragraph = letter.children[row].lastElementChild;
+          paragraph.className = "typing";
+          chars = Array.from(lines[row]);
+        }
+        // If Komal scrolls ahead of the animation, let her read at her own pace.
+        if (pos%12===0 && paragraph.getBoundingClientRect().bottom<30) return finish();
+        paragraph.textContent += chars[pos++] || "";
+        if (pos >= chars.length) {
+          paragraph.classList.remove("typing");
+          pos = 0;
+          if (++row === lines.length) return finish();
+        }
+        typingTimer = setTimeout(type,pos ? 24 : 310);
+      }
+      skip.onclick = finish;
+      if (reduced.matches || state.out) finish();
+      else type();
+    }
+    let fireworks;
+    function celebrate() {
+      if (!test && (state.completed!==3 || state.unlocked!==3 || Date.now()<reveal)) return;
+      clearTimeout(clockTimer);
+      clockTimer = undefined;
+      clearInterval(fireworks);
+      demoStart = undefined;
+      show("party",`<div class="kicker">13 December · round two</div>
+        <h1>Happy Birthday <span>Komal <small>🎂</small></span></h1>
+        <button class="cake">${art("cake")}<span aria-live="polite"></span></button>
+        <div><button class="soft mic" hidden>Blow into your mic</button>
+        <button class="soft tune" hidden>♫ Play Happy Birthday</button>
+        <small class="mic-note" role="status"></small></div>
+        <article class="paper"><h2>Dear Komal,</h2><div class="wish"></div>
+        <p hidden class="signature script">All my love,<br>Sri ♡</p>
+        <button class="small skip">Read all</button></article>
+        <div class="ticket" hidden></div>
+        <div class="giftbox coupons" hidden></div>
+        <div class="giftbox jarbox" hidden></div>
+        <button class="small replay">Celebrate again 🎀</button>
+        <div class="giftbox reply" hidden></div>`);
+      const cake = $(".cake");
+      function candles() {
+        document.body.classList.toggle("out",state.out);
+        cake.querySelector("span").textContent=state.out ? "Wish sent! Tap to relight ♡" : "Tap the cake to blow out the candles";
+        soundUI();
+      }
+      function blow() {
+        if (!cake.isConnected || state.out) return;
+        stopMic();
+        state.out=true;
+        save();
+        $(".mic").hidden=true;
+        $(".mic-note").textContent="";
+        candles();
+        const r=cake.getBoundingClientRect();
+        burst(innerWidth/2,r.top+50,70);
+        shower(68);
+        if (F.birthdayTune && sound) play(true);
+      }
+      candles();
+      wireMic(blow);
+      $(".tune").onclick=()=>play(true);
+      let lastCake=-Infinity;
+      cake.onclick=()=>{
+        if (performance.now()-lastCake<450) return;
+        lastCake=performance.now();
+        if (!state.out) { blow(); return; }
+        state.out=false;
+        save();
+        candles();
+        wireMic(blow);
+      };
+      wishJar();
+      vouchers();
+      replyCard();
+      $(".replay").onclick = () => { state.out = false; save(); celebrate(); };
+      typeWish();
+      makeTicket($(".ticket"),state.plan ?? 0,true);
+      if (reduced.matches) return;
+      shower(innerWidth<600 ? 72 : 125);
+      burst(innerWidth*.24,innerHeight*.3,48,true);
+      let n = 0;
+      fireworks = setInterval(() => {
+        if (screen !== "party" || ++n > 13) { clearInterval(fireworks); return; }
+        burst(innerWidth*(n%2 ? .72+Math.random()*.21 : .07+Math.random()*.21),
+          innerHeight*(.09+Math.random()*.42),48,true);
+      },480);
+    }
+
+    // One canvas handles fireworks, paper confetti and touch sparkles.
+    const canvas = $("#effects"), ctx = canvas.getContext("2d");
+    const palette = ["#ed5384","#ab7cf7","#ffaf48","#fff8ec","#fc94c2","#79c6cb"];
+    const rand = (min,max) => min+Math.random()*(max-min);
+    const pick = list => list[Math.floor(Math.random()*list.length)];
+    let particles = [], frame, lastFrame, lastTouch = 0;
+    function sizeCanvas() {
+      const dpr = Math.min(devicePixelRatio || 1,innerWidth<600 ? 1.35 : 2);
+      canvas.width = innerWidth*dpr;
+      canvas.height = innerHeight*dpr;
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+    }
+    sizeCanvas();
+    addEventListener("resize",sizeCanvas);
+    function animate(t) {
+      const dt = Math.min((t-lastFrame)/1000,.045);
+      lastFrame = t;
+      ctx.clearRect(0,0,innerWidth,innerHeight);
+      particles = particles.filter(p => {
+        p.age += dt;
+        if (p.age >= p.life || p.y > innerHeight+32) return false;
+        p.vy += p.gravity*dt;
+        p.x += p.vx*dt;
+        p.y += p.vy*dt;
+        ctx.save();
+        ctx.globalAlpha = Math.min(1,(p.life-p.age)*2);
+        ctx.translate(p.x,p.y);
+        ctx.fillStyle = p.color;
+        ctx.rotate(p.angle+p.age*p.spin);
+        if (p.kind === "paper") {
+          ctx.scale(1,Math.cos(p.age*7+p.angle));
+          ctx.fillRect(-p.r/2,-p.r,p.r,p.r*1.8);
+        } else if (p.kind === "spark") {
+          ctx.beginPath();
+          for(let i=0;i<8;i++) {
+            const r = p.r*(i%2 ? .28 : 1);
+            ctx.lineTo(Math.cos(i*Math.PI/4)*r,Math.sin(i*Math.PI/4)*r);
+          }
+          ctx.closePath();
+          ctx.fill();
+        } else {
+          ctx.strokeStyle = p.color;
+          ctx.lineWidth = 2.8;
+          ctx.lineCap = "round";
+          ctx.beginPath();
+          ctx.moveTo(0,0);
+          ctx.lineTo(-p.vx*.065,-p.vy*.065);
+          ctx.stroke();
+        }
+        ctx.restore();
+        return true;
+      });
+      frame = particles.length ? requestAnimationFrame(animate) : 0;
+    }
+    function add(p) {
+      if (particles.length > (innerWidth<600 ? 156 : 350) || reduced.matches || document.hidden) return;
+      particles.push({age:0,angle:rand(0,6.28),spin:rand(-5,5),r:rand(4,8),color:pick(palette),...p});
+      if (!frame) { lastFrame = performance.now(); frame = requestAnimationFrame(animate); }
+    }
+    function shower(n) {
+      for (let i=0;i<n;i++) add({kind:"paper",x:rand(0,innerWidth),y:rand(-innerHeight*.8,0),
+        vx:rand(-45,45),vy:rand(95,220),gravity:80,life:8});
+    }
+    function burst(x,y,n,fire=false) {
+      const shade = pick(palette);
+      for (let i=0;i<n;i++) {
+        const angle = i/n*Math.PI*2, speed = rand(65,fire?230:305);
+        add({kind:fire && i%4 ? "fire":"spark",x,y,
+          vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed-(fire?30:90),
+          gravity:fire?100:370,life:rand(.65,1.38),
+          ...(fire?{angle:0,spin:0,color:i%3?shade:pick(palette)}:{})});
+      }
+    }
+    function trail(e) {
+      const t = performance.now();
+      if (t-lastTouch < 40 || e.target?.closest?.(".voucher")) return;
+      lastTouch = t;
+      add({kind:"spark",x:e.clientX,y:e.clientY,vx:rand(-28,28),vy:-38,life:.65,r:rand(5,12),gravity:150});
+    }
+    addEventListener("pointermove",trail,{passive:true});
+    addEventListener("pointerdown",trail,{passive:true});
+    addEventListener("touchmove",e => { if (e.touches[0]) trail(e.touches[0]); },{passive:true});
+    for (let i=0;i<(innerWidth<600?26:48);i++) {
+      const star = document.createElement("span");
+      const x = i%2 ? rand(2,36) : rand(64,98);
+      star.textContent = pick(["✧","✦","✦","•","·","♡"]);
+      star.style.cssText = `left:${x}%;top:${rand(3,94)}%;font-size:${rand(10,28)}px;
+        color:${pick(["#fff","#fff","#f6b958","#ed92af","#bc95d8"])};animation-delay:-${rand(0,4)}s`;
+      $(".dust").append(star);
+    }
+
+    // Web Audio stays silent until a user gesture. The mic never connects to output.
+    const AC=window.AudioContext || window.webkitAudioContext;
+    const music=$(".music");
+    let audio, song=0, note=0, tuneEnd=0, sound=false, playing=false, run=0;
+    let voices=new Set();
+    const notes=[523,659,784,0,880,784,659,0,587,698,880,1047,988,784,0,0,
+                 659,784,1047,0,1175,1047,784,659,587,698,659,587,523,0,0,0];
+    function chime(hz,when,duration=1.35) {
+      if (!hz || document.hidden) return;
+      const tone=audio.createOscillator(), gain=audio.createGain();
+      tone.frequency.value=hz;
+      gain.gain.setValueAtTime(0,when);
+      gain.gain.linearRampToValueAtTime(.052,when+.017);
+      gain.gain.exponentialRampToValueAtTime(.0001,when+duration);
+      tone.connect(gain).connect(audio.destination);
+      voices.add(tone);
+      tone.onended=()=>{ voices.delete(tone); tone.disconnect(); gain.disconnect(); };
+      tone.start(when);
+      tone.stop(when+duration+.02);
+    }
+    function soundUI() {
+      music.setAttribute("aria-pressed",String(sound || playing));
+      music.title=sound || playing ? "Mute music" : "Play music";
+      music.setAttribute("aria-label",music.title);
+      if ($(".tune")) $(".tune").hidden=!AC || !F.birthdayTune || !state.out || playing;
+    }
+    function silence() {
+      run++;
+      clearInterval(song);
+      clearTimeout(tuneEnd);
+      for (const v of voices) { try { v.stop(); } catch {} }
+      voices.clear();
+      playing=false;
+      soundUI();
+    }
+    async function play(birthday=false) {
+      if (!AC || document.hidden) return;
+      silence();
+      const token=run;
+      playing=birthday;
+      soundUI();
+      try {
+        if (!audio) audio=new AC();
+        await audio.resume();
+        if (token!==run) return;
+        if (!birthday) {
+          const step=()=>chime(notes[note++%notes.length],audio.currentTime);
+          step();
+          song=setInterval(step,365);
+          return;
+        }
+        // Traditional tune in F major. Pairs are MIDI note and duration in beats.
+        const score=[
+          [60,.75],[60,.25],[62,1],[60,1],[65,1],[64,2],
+          [60,.75],[60,.25],[62,1],[60,1],[67,1],[65,2],
+          [60,.75],[60,.25],[72,1],[69,1],[65,1],[64,1],[62,2],
+          [70,.75],[70,.25],[69,1],[65,1],[67,1],[65,2]
+        ];
+        let delay=.04;
+        for (const [midi,beats] of score) {
+          chime(440*2**((midi-69)/12),audio.currentTime+delay,.35+beats*.51);
+          delay+=beats*.46;
+        }
+        tuneEnd=setTimeout(()=>{
+          if (token!==run) return;
+          playing=false;
+          soundUI();
+          if (sound) play();
+          else audio.suspend().catch(()=>{});
+        },(delay+.45)*1000);
+      } catch {
+        if (token===run) { sound=false; silence(); }
+      }
+    }
+    if (!AC) music.style.visibility="hidden";
+    music.onclick=()=>{
+      if (sound || playing) {
+        sound=false;
+        silence();
+        audio?.suspend().catch(()=>{});
+      } else { sound=true; play(); }
+    };
+
+    // Only transient amplitude samples, no recorder, persistence or upload.
+    let micSession=null;
+    function stopMic() {
+      const m=micSession;
+      if (!m) return;
+      micSession=null;
+      clearTimeout(m.limit);
+      cancelAnimationFrame(m.frame);
+      m.stream?.getTracks().forEach(t=>t.stop());
+      try { m.source?.disconnect(); m.ctx?.close().catch(()=>{}); } catch {}
+      m.btn.textContent="Blow into your mic";
+      m.info.textContent="";
+    }
+    function wireMic(blow) {
+      const btn=$(".mic"),info=$(".mic-note");
+      if (!F.mic || !window.isSecureContext || !navigator.mediaDevices?.getUserMedia ||
+          !AC || !AC.prototype.createAnalyser || !AC.prototype.createMediaStreamSource) return;
+      btn.hidden=state.out;
+      btn.onclick=async ()=>{
+        if (micSession) { stopMic(); return; }
+        if (state.out || !btn.isConnected) return;
+        const m=micSession={btn,info};
+        btn.textContent="Cancel mic";
+        info.textContent="Only checking sound levels here. Nothing is recorded or sent.";
+        try {
+          m.ctx=new AC();
+          const resumed=m.ctx.resume().catch(()=>{});
+          m.limit=setTimeout(()=>{ if (m===micSession) stopMic(); },18000);
+          const stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:false,autoGainControl:false}});
+          if (micSession!==m) { stream.getTracks().forEach(t=>t.stop()); return; }
+          m.stream=stream;
+          await resumed;
+          if (micSession!==m) return;
+          const analyser=m.ctx.createAnalyser();
+          analyser.fftSize=1024;
+          m.source=m.ctx.createMediaStreamSource(stream);
+          m.source.connect(analyser);
+          const samples=new Uint8Array(analyser.fftSize);
+          let floor=0,n=0,since=0,start=performance.now();
+          info.textContent="One quiet second, then blow gently. ♡";
+          function listen(t) {
+            if (micSession!==m) return;
+            analyser.getByteTimeDomainData(samples);
+            let energy=0;
+            for (const x of samples) energy+=((x-128)/128)**2;
+            const level=Math.sqrt(energy/samples.length);
+            if (t-start<700) { floor+=level; n++; }
+            else {
+              if (btn.textContent!=="Stop listening") {
+                btn.textContent="Stop listening";
+                info.textContent="Blow now, or tap the cake anytime.";
+              }
+              if (level>Math.max(.038,Math.min(.32,2.65*floor/Math.max(1,n)))) {
+                if (!since) since=t;
+                if (t-since>200) { stopMic(); blow(); return; }
+              } else since=0;
+            }
+            m.frame=requestAnimationFrame(listen);
+          }
+          m.frame=requestAnimationFrame(listen);
+        } catch {
+          if (m===micSession) { stopMic(); info.textContent="Tap the cake to make your wish. ♡"; }
+        }
+      };
+    }
+
+    // Private, on-device helper. The template was captured before rendering the preview.
+    function setupPhotoTool() {
+      if (!template || !F.photos || !F.photoTool || !window.FileReader || !window.Blob ||
+          !URL.createObjectURL || !HTMLCanvasElement.prototype.toBlob) return;
+      const panel=document.createElement("details");
+      panel.className="photo-tool";
+      panel.innerHTML=`<summary>Prepare photos</summary>
+        <p>Choose up to 8 photos for a new gallery. These stay on this device. This replaces any existing gallery in the new copy.</p>
+        <input type="file" accept="image/*" multiple aria-label="Select photos">
+        <div class="drafts"></div><p role="status"></p>
+        <button hidden class="soft">Build my copy</button>
+        <a hidden class="soft" download="For-Komal-Photos.html">Save HTML with photos</a>
+        <textarea hidden readonly rows="4" aria-label="CONFIG photos array"></textarea>`;
+      $(".preview").after(panel);
+      const picker=panel.querySelector("input"),list=panel.querySelector(".drafts");
+      const status=panel.querySelector("[role=status]"),build=panel.querySelector("button");
+      const out=panel.querySelector("textarea"), link=panel.querySelector("a");
+      let url="";
+      function invalidate() {
+        if (url) releaseURL(url);
+        url="";
+        link.hidden=out.hidden=true;
+        link.removeAttribute("href");
+        out.value="";
+      }
+      async function convert(file) {
+        const img=new Image(),src=URL.createObjectURL(file);
+        try {
+          await new Promise((resolve,reject)=>{ img.onload=resolve; img.onerror=reject; img.src=src; });
+          const k=Math.min(1,900/Math.max(img.naturalWidth,img.naturalHeight));
+          const c=document.createElement("canvas");
+          c.width=Math.max(1,Math.round(img.naturalWidth*k));
+          c.height=Math.max(1,Math.round(img.naturalHeight*k));
+          const g=c.getContext("2d");
+          g.fillStyle="#fffaf3";
+          g.fillRect(0,0,c.width,c.height);
+          g.drawImage(img,0,0,c.width,c.height);
+          const jpg=await new Promise(resolve=>c.toBlob(resolve,"image/jpeg",.70));
+          return await new Promise((resolve,reject)=>{
+            const reader=new FileReader();
+            reader.onload=()=>resolve(reader.result);
+            reader.onerror=reject;
+            reader.readAsDataURL(jpg);
+          });
+        } finally { URL.revokeObjectURL(src); }
+      }
+      picker.onchange=async ()=>{
+        picker.disabled=true;
+        list.replaceChildren();
+        invalidate();
+        build.hidden=true;
+        status.textContent="Preparing your photos…";
+        for (const file of Array.from(picker.files).slice(0,8)) {
+          try {
+            const data=await convert(file);
+            const row=document.createElement("label");
+            row.innerHTML='<img alt=""><input maxlength="120" placeholder="Add a short caption…" aria-label="Photo caption">';
+            row.querySelector("img").src=data;
+            row.querySelector("input").oninput=invalidate;
+            list.append(row);
+          } catch {}
+        }
+        picker.disabled=false;
+        build.hidden=!list.children.length;
+        status.textContent=build.hidden ? "Try a JPEG or PNG." : "Write a caption for each photo, then build your copy.";
+      };
+      build.onclick=()=>{
+        invalidate();
+        const items=Array.from(list.children,row=>({src:row.querySelector("img").src,caption:row.querySelector("input").value.trim()}));
+        if (!items.length || items.some(x=>!x.caption)) { status.textContent="Each photo needs a caption."; return; }
+        const json=JSON.stringify(items).replaceAll("<","\\u003c");
+        out.value=json;
+        out.hidden=false;
+        const file=template.replace(/(\n      photos: )[\s\S]*?(\n      bowLine:)/,(_,before,after)=>before+json+","+after);
+        if (file===template) { status.textContent="Copy the array below into CONFIG.photos."; return; }
+        const blob=new Blob([file],{type:"text/html;charset=utf-8"});
+        url=URL.createObjectURL(blob);
+        link.href=url;
+        link.hidden=false;
+        status.textContent=`Your new copy is ${(blob.size/1048576).toFixed(2)} MB. Save the file, or copy the array below into CONFIG.photos.`;
+      };
+    }
+
+    // Test links open the finale immediately. The dots jump straight to chapters.
+    if (test) {
+      const tools = $(".preview");
+      tools.hidden = false;
+      setupPhotoTool();
+      tools.innerHTML = '<button>Preview locks</button><button>Try midnight</button><button>Finale</button>';
+      tools.children[0].onclick = () => { clearTimeout(clockTimer); demoStart = undefined; current = current === 3 ? 0 : current; gate(current); };
+      tools.children[1].onclick = () => { current = 3; demoStart = Date.now()+3000; tick(); };
+      tools.children[2].onclick = () => go(3);
+    }
+    route(state.completed,true);
+    go(test ? 3 : state.completed);
+  </script>
+</body>
+</html>
